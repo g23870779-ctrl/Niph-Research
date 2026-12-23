@@ -1,18 +1,19 @@
 {
  "schemaVersion": "niph-fair/site-index/1.0",
- "generated": "2026-12-23T17:54:49+00:00",
+ "generated": "2026-12-23T18:49:50+00:00",
  "policy": {
   "id": "PEP-FAIR-001",
   "version": "1.0",
   "fileSha256": "3765a845e167737701a3258851ce7ab2bd5cc6534c1f463f69bd448a4701355b",
   "includedFiles": 347,
-  "redactedDocuments": 4
+  "redactedDocuments": 27
  },
  "source": {
   "export": "data.json",
+  "visibility": "internal build export; not a deployed artifact",
   "manifestDigest": "48680401ffdee81845015cad3463b9320b4bd8f6cfbfa229f7433570a13652b2",
   "manifestFileCount": 347,
-  "note": "Generated only from data.json, the PEP-FAIR-001 approved public export. Excluded files are never read by this script and cannot appear here."
+  "note": "The public machine-readable catalog is site-index.json. It is generated from data.json, the PEP-FAIR-001 approved export, which is an internal build input and is not deployed. Excluded files are never read by this script and cannot appear here."
  },
  "counts": {
   "booths": 25,
@@ -2739,7 +2740,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20060%20-%20Fair%20Prototype%20Health%20Monitor%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/07%20-%20Engineering%20and%20Prototypes/Working%20Demonstrations/Prototype%20060%20-%20Fair%20Prototype%20Health%20Monitor/prototype.py",
-   "publishedSha256": "aabac326c64c4106b6f7ce6a1f6f8099a8f9e659644cca7f817604335384e703"
+   "publishedSha256": "0a4c0b707db8310821a243c9096bb9435878e468f07baf4e6a70fd6758c37b45"
   },
   {
    "id": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 060 - Fair Prototype Health Monitor/results.txt",
@@ -3098,7 +3099,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20029%20-%20Fair%20Validity%20Gate%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20029%20-%20Fair%20Validity%20Gate/README.md",
-   "publishedSha256": "9a0447080da9d02cea9b4d067fbdb954b5a4d224b97116e149cef008bb75c98e"
+   "publishedSha256": "bc9cef1d1eb617005d956b7601bbd5a9bdf0d2b925024e196fcd1a5cd36d500a"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 029 - Fair Validity Gate/prototype.py",
@@ -3113,7 +3114,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20029%20-%20Fair%20Validity%20Gate%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20029%20-%20Fair%20Validity%20Gate/prototype.py",
-   "publishedSha256": "c7b11149c539e7436fd28645a1dd978d5f54bbbe868d1c1b80098db3256263dc"
+   "publishedSha256": "8e36b48888b4b05520d80ce77034a82410b56d2bb8d4f943ec5c16e3e88e8f88"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 029 - Fair Validity Gate/results.txt",
@@ -3128,7 +3129,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20029%20-%20Fair%20Validity%20Gate%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20029%20-%20Fair%20Validity%20Gate/results.txt",
-   "publishedSha256": "a3289da2767f3c22c1e79c552087ea39d15d6e57110a372f3630ebdd36f6c240"
+   "publishedSha256": "caf725b21e6defdfe7b32d5f885500b1e53614e074fce566d23ef2bf7141d750"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 058 - Training Run Configuration Schema/Limitations and Unresolved Questions.md",
@@ -3293,7 +3294,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20059%20-%20Data%20Contract%20Re-Validation%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20059%20-%20Data%20Contract%20Re-Validation/README.md",
-   "publishedSha256": "292fb597c7086e712b55cc7bbbced33c0fda1294759c186ab0023196a8834ffd"
+   "publishedSha256": "8c10b5925c4b8f45b797fd74f5633837068236f20b6c2eb8bc37d14ea98f89ae"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 059 - Data Contract Re-Validation/prototype.py",
@@ -3308,7 +3309,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20059%20-%20Data%20Contract%20Re-Validation%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20059%20-%20Data%20Contract%20Re-Validation/prototype.py",
-   "publishedSha256": "066ebc3047855370e739f5eac8badd527d46734d62ba6c3f21bf43c3c0a9e299"
+   "publishedSha256": "00f5925664c31a52b47ebbf55bc9cd6203faaf66a3a446f72b68f52e33effe5d"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 059 - Data Contract Re-Validation/results.txt",
@@ -3323,7 +3324,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20059%20-%20Data%20Contract%20Re-Validation%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/Prototype%20059%20-%20Data%20Contract%20Re-Validation/results.txt",
-   "publishedSha256": "708278f0df8ac09f7dc47e7cf07dfc91c3734eddf27a6ad52a9e996bbdebf6e4"
+   "publishedSha256": "7d9e470b5ed0531983aab286e888804943014218abe29d70189d5693d9ece60f"
   },
   {
    "id": "file:Fair Grounds/11 - Operational Testability and Measurement/declaration_lint.py",
@@ -3338,7 +3339,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2Fdeclaration_lint.py",
    "rawUrl": "../Fair%20Grounds/11%20-%20Operational%20Testability%20and%20Measurement/declaration_lint.py",
-   "publishedSha256": "064f109203225a1b059be73305c18a8c8f51c38405d7fcab6ee27c86d51cd4f9"
+   "publishedSha256": "27354566bd0280cae213d6683dfab3b70143b61cd129b0edc8dc359ccc46c994"
   },
   {
    "id": "file:Fair Grounds/12 - Preservation Economics/Proposed Experiments.md",
@@ -3458,7 +3459,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F12%20-%20Preservation%20Economics%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/12%20-%20Preservation%20Economics/results.txt",
-   "publishedSha256": "e63cbc16d1f0e0a2eaaea0a868172413e109181b4aed0f85c32df2f1f7d299d2"
+   "publishedSha256": "a5c4dbb38dd633b95c8aa413dfd9a690459d4f0b4f9ca20c16fafb434f1b243e"
   },
   {
    "id": "file:Fair Grounds/13 - Temporal Information Dynamics/Session Continuity/README.md",
@@ -3668,7 +3669,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20022%20-%20Reproducibility%20and%20Evidence-Grade%20Gate%2F_probe_diffs.py",
    "rawUrl": "../Fair%20Grounds/14%20-%20Fair%20Governance%20and%20Observability/Prototype%20022%20-%20Reproducibility%20and%20Evidence-Grade%20Gate/_probe_diffs.py",
-   "publishedSha256": "06cea60f3edad2f76b77557936de8d4503fe4487125be95d6e0cd639d84a6b4f"
+   "publishedSha256": "9a78e76b5e349b4f9fa0dcb77e7d750fa023f029b2c12ee58c1b121f0569e7d5"
   },
   {
    "id": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 022 - Reproducibility and Evidence-Grade Gate/err.txt",
@@ -3863,7 +3864,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20062%20-%20Record%20Integrity%20Audit%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/14%20-%20Fair%20Governance%20and%20Observability/Prototype%20062%20-%20Record%20Integrity%20Audit/results.txt",
-   "publishedSha256": "e9324500c6ce245e7a168e3e7c1347d9448810e1e921122ed31159c031573214"
+   "publishedSha256": "289adf72a2d9c1e5d832ddf972e15d562ee6be0f3b149333a942c5dbac0365e7"
   },
   {
    "id": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 063 - Prototype Identity Binding & Tamper Monitor/Limitations and Unresolved Questions.md",
@@ -3893,7 +3894,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20063%20-%20Prototype%20Identity%20Binding%20%26%20Tamper%20Monitor%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/14%20-%20Fair%20Governance%20and%20Observability/Prototype%20063%20-%20Prototype%20Identity%20Binding%20%26%20Tamper%20Monitor/README.md",
-   "publishedSha256": "3a01e713e4454089cd621a9815bdb111d1196d43146c8f8593bda1270ca8af02"
+   "publishedSha256": "1a2b65402eb045483be0bbeaa157f8d8c6fe39fde64e2c44f5f604c2b477ff14"
   },
   {
    "id": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 063 - Prototype Identity Binding & Tamper Monitor/prototype.py",
@@ -3923,7 +3924,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20063%20-%20Prototype%20Identity%20Binding%20%26%20Tamper%20Monitor%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/14%20-%20Fair%20Governance%20and%20Observability/Prototype%20063%20-%20Prototype%20Identity%20Binding%20%26%20Tamper%20Monitor/results.txt",
-   "publishedSha256": "217d03b25c4b3ab929a57de7ce106dadd78e166118ca644febf320c4c04d706f"
+   "publishedSha256": "d3487df5377c63a8451a02a99e032c9020d32b25b98278ee4994b354212c402b"
   },
   {
    "id": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 070 - Governance Ledger Verifier/results.txt",
@@ -4463,7 +4464,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20043%20-%20Independent%20Replication%20Harness%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20043%20-%20Independent%20Replication%20Harness/README.md",
-   "publishedSha256": "b0d40260ae6836a62f728810547a3f2468076fc60815a30a9fdc9dcb4385bc71"
+   "publishedSha256": "c305c5ffd1436a3d7f9feaaec52334c8fe9fb706d8de5053cb4b9d227dc7c34a"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 043 - Independent Replication Harness/prototype.py",
@@ -4478,7 +4479,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20043%20-%20Independent%20Replication%20Harness%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20043%20-%20Independent%20Replication%20Harness/prototype.py",
-   "publishedSha256": "cb66ee081255a8d8b7ff26b5b6d8dcbe4c674b28e14ebf6fc34090e24865a727"
+   "publishedSha256": "8d95305cc59db6d0e9cfe8af16ccf5a47c6a42ac06ea0eb368c7b2983d2233d0"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 043 - Independent Replication Harness/replication-summary.json",
@@ -4493,7 +4494,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20043%20-%20Independent%20Replication%20Harness%2Freplication-summary.json",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20043%20-%20Independent%20Replication%20Harness/replication-summary.json",
-   "publishedSha256": "b5b1084cee13aa5b07739c9b4d62b4c188e6a5fbcdd3cb27e4ba56cfac4550d1"
+   "publishedSha256": "91c9674db93cf74d0f62eda7578286d2eb0fe3943698661daaee113908adef93"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 043 - Independent Replication Harness/results.txt",
@@ -4523,7 +4524,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20043%20-%20Independent%20Replication%20Harness%2Ftest_quick.py",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20043%20-%20Independent%20Replication%20Harness/test_quick.py",
-   "publishedSha256": "4df7b7c48f63926ddd944a54816a1ed73ec156392023fb5cf2cd957a5cea0f10"
+   "publishedSha256": "bcc2f3c420e1e376168317ff8c8ecc1f94afcbb81f42d3ad888c2ed45e1f9fcd"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 045 - Evidence-Grade Verification Gate/Limitations.md",
@@ -4568,7 +4569,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20045%20-%20Evidence-Grade%20Verification%20Gate%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20045%20-%20Evidence-Grade%20Verification%20Gate/results.txt",
-   "publishedSha256": "f98540e60c034a4dcdb10852e43a6454dd0b698c940a55c9d73e835dafd2a4d9"
+   "publishedSha256": "a62c936907c91dba2e2250aee5828c33905ef15f27cd6fb4aa01b0acdbc0219f"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 045 - Evidence-Grade Verification Gate/verify.py",
@@ -4613,7 +4614,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20047%20-%20T1%20Declaration%20Retrofit%20Protocol%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20047%20-%20T1%20Declaration%20Retrofit%20Protocol/README.md",
-   "publishedSha256": "0d46d753e0037de89ff4880a68db05d046108a68252a80a8b9ed548efeef03e4"
+   "publishedSha256": "13163981e22e3ef49fbd94b31cb4268178a968e3dc873cbc34c6dcac05ba4d8e"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 047 - T1 Declaration Retrofit Protocol/prototype.py",
@@ -4628,7 +4629,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20047%20-%20T1%20Declaration%20Retrofit%20Protocol%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20047%20-%20T1%20Declaration%20Retrofit%20Protocol/prototype.py",
-   "publishedSha256": "9e43119c668477785a17b6f3c22ab742cd0eb594fa49950fa7c5da9ec449cf9b"
+   "publishedSha256": "2083b01855c5e3669414acf0d2107b9d17bb51075c52246821ce4cdccae98f4f"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 047 - T1 Declaration Retrofit Protocol/scaffolds/Prototype_001___Value_Prioritization_T1_scaffold.md",
@@ -5408,7 +5409,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20056%20-%20Stable%20Prototype%20Identity%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20056%20-%20Stable%20Prototype%20Identity/results.txt",
-   "publishedSha256": "4bdd2b27d0d2ce16f4f34ae07874797fc1ffdf79e817e07677e99e21f4c4f5a2"
+   "publishedSha256": "34583226680bb3c947e68238f56e513780b5fd9274fbefb750cfea2d0786d168"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 057 - Relationship Ledger and Register Audit/Limitations and Unresolved Questions.md",
@@ -5633,7 +5634,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20080%20-%20Cross-Environment%20Replication%20Harness%2FLimitations%20and%20Unresolved%20Questions.md",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20080%20-%20Cross-Environment%20Replication%20Harness/Limitations%20and%20Unresolved%20Questions.md",
-   "publishedSha256": "fa56b3b1bbac8bcb796bc854ecd904a9247544a092fdc5d3091d03194ad33624"
+   "publishedSha256": "3a52492691fbff56b9dbffefa1de1a29a16a0841e7be3260942e2c7bc419c24a"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 080 - Cross-Environment Replication Harness/README.md",
@@ -5648,7 +5649,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20080%20-%20Cross-Environment%20Replication%20Harness%2FREADME.md",
    "rawUrl": "../Fair%20Grounds/19%20-%20Metascience%20and%20Replication%20Infrastructure/Prototype%20080%20-%20Cross-Environment%20Replication%20Harness/README.md",
-   "publishedSha256": "0cd0ce3163a2c53305766cf8bf2364f21df587e578d1c9514544c394e6985e82"
+   "publishedSha256": "3edcc6b32568d243c0e79d65210953e3051edce53a7bb1d2013516b1e1725102"
   },
   {
    "id": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 080 - Cross-Environment Replication Harness/prototype.py",
@@ -6038,7 +6039,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F22%20-%20Fair%20Product%20Analytics%20and%20Instrumentation%2FPrototype%20064%20-%20Fair%20Adoption%20%26%20Funnel%20Monitor%2Fprototype.py",
    "rawUrl": "../Fair%20Grounds/22%20-%20Fair%20Product%20Analytics%20and%20Instrumentation/Prototype%20064%20-%20Fair%20Adoption%20%26%20Funnel%20Monitor/prototype.py",
-   "publishedSha256": "7454f04f00561c20817a64eaecc9c3fa75494bb2c24adf2861b8db0ed6119a36"
+   "publishedSha256": "8c22c97709bbee64d34000f29e63e9e6622adec7ab62dbe71b6303fcdf265ae0"
   },
   {
    "id": "file:Fair Grounds/22 - Fair Product Analytics and Instrumentation/Prototype 064 - Fair Adoption & Funnel Monitor/results.txt",
@@ -6263,7 +6264,7 @@
    "hasText": true,
    "url": "index.html#/doc?path=Fair%20Grounds%2F24%20-%20Disclosure%20Boundaries%20and%20Data%20Minimization%2FPrototype%20085%20-%20Disclosure-Boundary%20Standing%20Register%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/24%20-%20Disclosure%20Boundaries%20and%20Data%20Minimization/Prototype%20085%20-%20Disclosure-Boundary%20Standing%20Register/results.txt",
-   "publishedSha256": "741889172ab499b4c424708eb6db2b649864d12129a38e7e775eb55a58f1c5f6"
+   "publishedSha256": "03d9dff8a3d911679d29a05ef3a58ed26c7d27612554957da720a09168205b07"
   },
   {
    "id": "file:Niph Research - Publication Standards/Live Publications/Niph-Research-Metascientific-Publication-2026-12-20.pdf",
@@ -8596,7 +8597,7 @@
    "documentId": "file:Fair Grounds/24 - Disclosure Boundaries and Data Minimization/Prototype 085 - Disclosure-Boundary Standing Register/results.txt",
    "bytes": 2774,
    "modified": "2026-12-23T07:32:27Z",
-   "excerpt": "P085 Disclosure-Boundary Standing Register run: (volatile timestamp stripped for byte-identical rerun) root: F:\\Niph Research Science Fair\\Fair Grounds auth: auth-008 active: True log rows decisions: 21 revocations: 3 unparseable: 0 active decisions: 15 scanned artifacts (mind-touching): 742 embedded: 641 covered: 576…",
+   "excerpt": "P085 Disclosure-Boundary Standing Register run: (volatile timestamp stripped for byte-identical rerun) root: [local path redacted] Grounds auth: auth-008 active: True log rows decisions: 21 revocations: 3 unparseable: 0 active decisions: 15 scanned artifacts (mind-touching): 742 embedded: 641 covered: 576 (path-match…",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F24%20-%20Disclosure%20Boundaries%20and%20Data%20Minimization%2FPrototype%20085%20-%20Disclosure-Boundary%20Standing%20Register%2Fresults.txt"
   },
@@ -8765,7 +8766,7 @@
    "documentId": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 056 - Stable Prototype Identity/results.txt",
    "bytes": 6777,
    "modified": "2026-12-19T09:22:18Z",
-   "excerpt": "Prototype 056 - Stable Prototype Identity Registry Stable ID: ms-prototype-identity-v1 Booth 19 - Metascience and Replication Infrastructure FAIR_ROOT=F:\\Niph Research Science Fair Folder anchor: ^Prototype <NNN> - <name>$ (sorted recursive discovery)",
+   "excerpt": "Prototype 056 - Stable Prototype Identity Registry Stable ID: ms-prototype-identity-v1 Booth 19 - Metascience and Replication Infrastructure FAIR_ROOT=[local path redacted] Folder anchor: ^Prototype <NNN> - <name>$ (sorted recursive discovery)",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20056%20-%20Stable%20Prototype%20Identity%2Fresults.txt"
   },
@@ -8830,7 +8831,7 @@
    "documentId": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 063 - Prototype Identity Binding & Tamper Monitor/results.txt",
    "bytes": 19371,
    "modified": "2026-12-19T07:51:59Z",
-   "excerpt": "Prototype 063 - Prototype Identity Binding & Tamper Monitor Stable ID: sentry-prototype-identity-binding-v1 Booth 14 - Fair Governance and Observability Contributor: Sentry (Security Engineer, profile sentry) FAIR_ROOT=F:\\Niph Research Science Fair Registry: prototype-registry.jsonl (present) Folder anchor: ^Prototype…",
+   "excerpt": "Prototype 063 - Prototype Identity Binding & Tamper Monitor Stable ID: sentry-prototype-identity-binding-v1 Booth 14 - Fair Governance and Observability Contributor: Sentry (Security Engineer, profile sentry) FAIR_ROOT=[local path redacted] Registry: prototype-registry.jsonl (present) Folder anchor: ^Prototype <NNN>…",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20063%20-%20Prototype%20Identity%20Binding%20%26%20Tamper%20Monitor%2Fresults.txt"
   },
@@ -8856,7 +8857,7 @@
    "documentId": "file:Fair Grounds/14 - Fair Governance and Observability/Prototype 062 - Record Integrity Audit/results.txt",
    "bytes": 446,
    "modified": "2026-12-19T07:39:37Z",
-   "excerpt": "Prototype 062 - Record Integrity Audit Stable ID: seal-record-integrity-v1 Booth 14 - Fair Governance and Observability Contributor: Seal (Record Substrate Integrity Owner, profile seal) FAIR_ROOT=F:\\Niph Research Science Fair Log: integrity-log.jsonl (append-only; prior entries never rewritten)",
+   "excerpt": "Prototype 062 - Record Integrity Audit Stable ID: seal-record-integrity-v1 Booth 14 - Fair Governance and Observability Contributor: Seal (Record Substrate Integrity Owner, profile seal) FAIR_ROOT=[local path redacted] Log: integrity-log.jsonl (append-only; prior entries never rewritten)",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F14%20-%20Fair%20Governance%20and%20Observability%2FPrototype%20062%20-%20Record%20Integrity%20Audit%2Fresults.txt"
   },
@@ -8947,7 +8948,7 @@
    "documentId": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 059 - Data Contract Re-Validation/results.txt",
    "bytes": 5421,
    "modified": "2026-12-19T03:25:23Z",
-   "excerpt": "Prototype 059 - Data Contract Re-Validation Trigger Fair root: F:\\Niph Research Science Fair Registry: F:\\Niph Research Science Fair\\prototype-registry.jsonl",
+   "excerpt": "Prototype 059 - Data Contract Re-Validation Trigger Fair root: [local path redacted] Registry: [local path redacted]",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20059%20-%20Data%20Contract%20Re-Validation%2Fresults.txt"
   },
@@ -8986,7 +8987,7 @@
    "documentId": "file:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 045 - Evidence-Grade Verification Gate/results.txt",
    "bytes": 1791,
    "modified": "2026-12-18T18:42:08Z",
-   "excerpt": "Prototype 045 - Evidence-Grade Verification Gate Stable ID: ms-evidence-grade-v1 Booth 19 - Metascience and Replication Infrastructure FAIR_ROOT: F:\\Niph Research Science Fair Folder anchor: ^Prototype <NNN> - <name>$ Discovered prototypes: 37 Verifying: Prototype 019 - Hard Provenance Invariant, Prototype 055…",
+   "excerpt": "Prototype 045 - Evidence-Grade Verification Gate Stable ID: ms-evidence-grade-v1 Booth 19 - Metascience and Replication Infrastructure FAIR_ROOT: [local path redacted] Folder anchor: ^Prototype <NNN> - <name>$ Discovered prototypes: 37 Verifying: Prototype 019 - Hard Provenance Invariant, Prototype 055 - Metric…",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F19%20-%20Metascience%20and%20Replication%20Infrastructure%2FPrototype%20045%20-%20Evidence-Grade%20Verification%20Gate%2Fresults.txt"
   },
@@ -9077,7 +9078,7 @@
    "documentId": "file:Fair Grounds/11 - Operational Testability and Measurement/Prototype 029 - Fair Validity Gate/results.txt",
    "bytes": 19223,
    "modified": "2026-12-18T08:13:49Z",
-   "excerpt": "Prototype 029 - Fair Validity Gate Root: F:\\Niph Research Science Fair\\Fair Grounds Register: F:\\Niph Research Science Fair\\Fair Grounds\\11 - Operational Testability and Measurement\\Prototype 029 - Fair Validity Gate\\validity-register.jsonl Prototype folders found: 31 Declaration fields required: 10",
+   "excerpt": "Prototype 029 - Fair Validity Gate Root: [local path redacted] Grounds Register: [local path redacted] Grounds\\11 - Operational Testability and Measurement\\Prototype 029 - Fair Validity Gate\\validity-register.jsonl Prototype folders found: 31 Declaration fields required: 10",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F11%20-%20Operational%20Testability%20and%20Measurement%2FPrototype%20029%20-%20Fair%20Validity%20Gate%2Fresults.txt"
   },
@@ -9181,7 +9182,7 @@
    "documentId": "file:Fair Grounds/12 - Preservation Economics/results.txt",
    "bytes": 211,
    "modified": "2026-12-18T02:52:59Z",
-   "excerpt": "[local path redacted]\\AppData\\Local\\Programs\\Python\\Python313\\python.exe: can't open file 'F:\\\\Niph Research Science Fair\\\\Fair Grounds\\\\12 - Preservation Economics\\\\prototype.py': [Errno 2] No such file or directory",
+   "excerpt": "[local path redacted] can't open file '[local path redacted] Grounds\\\\12 - Preservation Economics\\\\prototype.py': [Errno 2] No such file or directory",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F12%20-%20Preservation%20Economics%2Fresults.txt"
   },
