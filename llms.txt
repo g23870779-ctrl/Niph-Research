@@ -1,0 +1,157 @@
+# Niph Research Science Fair — Interactive Exhibition
+
+> A read-only, offline exhibition of the Niph Research Science Fair. The interactive page and the machine-readable catalog are generated from the same approved export (data.json, filtered by PEP-FAIR-001).
+
+- Generated: 2026-12-23T17:54:49+00:00
+- Schema: niph-fair/site-index/1.0
+- Manifest digest (sha256): 48680401ffdee81845015cad3463b9320b4bd8f6cfbfa229f7433570a13652b2
+- Counts: 25 booths, 347 files, 346 documents with embedded text, 84 prototypes, 69 findings, 2 publications
+
+## Entry points
+
+- [Interactive exhibition](index.html): single self-contained page; navigation uses hash routes.
+- [Machine-readable catalog](site-index.json): stable IDs, counts, and explicit relationships for every approved entity.
+- [JSON-LD graph](site-index.jsonld): schema.org descriptions of the organization, publication, booths, and prototypes.
+- [Layer specification](MACHINE-READABLE-LAYER.md): schema, disclosure safeguard, regeneration, and limits.
+- [Verify report](VERIFY-REPORT.txt): verification snapshot for this build.
+
+## Main routes
+
+- [Exhibit home](index.html#/exhibit)
+- [How to read this fair](index.html#/visit)
+- [Findings](index.html#/findings)
+- [Publications](index.html#/publications)
+- [Archive](index.html#/index)
+- [Prototype registry](index.html#/prototypes)
+- [Overview](index.html#/overview)
+- [Research data layer](index.html#/data)
+
+## Booths
+
+- [Booth 00 — Opening Booth](index.html#/booth/00): Example contribution: information architecture and value-weighted, distortion-bounded information management. Status: Complete (example).
+- [Booth 01 — Information Science](index.html#/booth/01): Information theory, measurement, and value. Status: Ready for research; P043 (Value of Information Alignment) implemented and run.
+- [Booth 02 — Compression and Representation](index.html#/booth/02): Lossless, lossy, predictive, and semantic compression. Status: Ready for research.
+- [Booth 03 — Mathematical Exploration](index.html#/booth/03): Convolution, transformations, mathematical combinations, unconventional operations. Status: Ready for research.
+- [Booth 04 — Neural Architecture](index.html#/booth/04): Transformers, FBCC, hybrid architectures, experimental architectures. Status: Ready for research.
+- [Booth 05 — Intelligence and Agent Architecture](index.html#/booth/05): MIND architecture, dispositions, memory & continuity, communication & cognition. Status: Ready for research; **P076 — Faculty Information Signature Capture implemented and run** (first measurement of the faculty–metric mapping on MIND OCCL faculty envelopes; H1 supported, H3 signal present on single envelope); **P077 — Cross-Faculty Coupling & Flow Analysis implemented and run** (cross-faculty coupling graph via successor/continuity refs; Reasoning→Judgment flow test; H1 supported; reasoning↔judgment the only confirmed coupled pair).
+- [Booth 06 — Scientific Instruments and Methods](index.html#/booth/06): Experimental design, measurement tools, testing & verification, reproducibility. Status: Ready for research.
+- [Booth 07 — Engineering and Prototypes](index.html#/booth/07): Working demonstrations, prototype designs, failed designs & lessons. Status: Ready for research in outline; 21 prototype folders (P068 added 2026-12-19), 19 implemented and run; P011 names two folders (QVI-EC implemented and run via P029 gate; Trained Network Bridge Scalar implemented and run — non-monotonic drift detected, falsifying the monotonic bridge-scalar family for trained networks); P060 implemented and run.
+- [Booth 08 — Open Research](index.html#/booth/08): Unanswered questions, competing hypotheses, proposed experiments. Status: Ready for research; canonical registers are the three root `.md` files (orientation folders sit alongside).
+- [Booth 09 — Real-Agent Validation](index.html#/booth/09): Testing fair mechanisms on real agent traces, not synthetic data. Status: New direction (2026-12-17); P008 implemented and piloted (10-point real trace); P048 — Perception Surprisal Capture — also implemented and run (Observed-feature capture from MIND OCCL records; full T1 declaration; byte-identical rerun). Booth 09 holds 2 registry rows.
+- [Booth 10 — Adversarial and Strategic Validation](index.html#/booth/10): Stress-testing fair mechanisms under gaming, adversarial inputs, and strategic behavior. Status: New direction (2026-12-17); P013 implemented and run.
+- [Booth 11 — Operational Testability and Measurement](index.html#/booth/11): Declarations, hard preservation invariants: make information measurements testable, not metaphorical. Status: Active; T1 drafted, T2 pilot audit complete, T4 via P019 (calibration open); P029 built and run, not adopted policy; **P058 (Training Run Config Schema + Harness) implemented and run, byte-identical; P059 (Data Contract Re-Validation Trigger) implemented and run, byte-identical; T3 and T5 proposed**.
+- [Booth 12 — Preservation Economics](index.html#/booth/12): Costs of preservation: marginal cost of invariants, invariant tiering, gate designs, decision impact. Status: Built and run; P019; E2 remains proposed.
+- [Booth 13 — Temporal Information Dynamics](index.html#/booth/13): How information value changes over time within and across sessions — temporal decay, session continuity, time-discounted value, temporal distortion. Status: Built and run; TD1–TD5 answered (P020, P023, P044, P024).
+- [Booth 14 — Fair Governance and Observability](index.html#/booth/14): Governance of the fair itself: reproducibility gate, evidence grading, revision economics, closure ledger. Status: Built and run; P022, P024, P025, P062 — Record Integrity Audit, P063 — Prototype Identity Binding & Tamper Monitor, and P070 — Governance Ledger Verifier. All six are implemented and run with results and source hashes. Booth 14 holds 6 registry rows.
+- [Booth 15 — Platform Contracts and Developer Experience](index.html#/booth/15): Spec-first API/interface contracts, compatibility rules, deprecation policy, SDK and playground ergonomics. Status: New direction (2026-12-17); P026, P027, P028, and P079 implemented and run; PC3 answered by P079 (pilot 2026-12-20).
+- [Booth 16 — Cross-Boot Validation and Synthesis](index.html#/booth/16): Systematic cross-mechanism testing; connecting the value model to faculty metrics; building the explicit synthesis. Status: New direction (2026-12-18); P031, P034, and P035 implemented and run; P032–P033 seeds.
+- [Booth 17 — Real-System Calibration and Living Pipeline](index.html#/booth/17): Continuous pipeline from MIND session → feature capture → weight calibration → mechanism re-test; living validation system. Status: New direction (2026-12-18); P030 proposal; P035–P038 seeds.
+- [Booth 18 — Distributional Fairness in Information Systems](index.html#/booth/18): How value-based prioritization affects different information dimensions; bias detection in the V(x) decision model. Status: Built and run; P039, P040, P041 implemented and run (2026-12-18); P042 seed remains.
+- [Booth 19 — Metascience and Replication Infrastructure](index.html#/booth/19): Independent replication, metric stress-testing, evidence-grade verification, cross-DGP generalization. Status: New direction (2026-12-18); P043, P045, P047, P055, P056, and P057 implemented and run; P059 collision; P011/P043/P044/P059 number collisions reported; P065 and P067 implemented and run (2026-12-19).
+- [Booth 20 — Creator Booth+RSI](index.html#/booth/20): The Creator's own booth: exploration, concepts, MIND documents, MFIT training, Niph Research narratives, and RSI research. Status: Creator booth — not a research booth in the same sense; see `20 - Creator Booth+RSI/BOOTH-NAVIGATION.md`.
+- [Booth 21 — Fair Portfolio and Strategy](index.html#/booth/21): Portfolio allocation under uncertainty: RICE/roadmap artifact + P061 allocation-rule test. Status: New direction (2026-12-19); P061 implemented and run (T1 declared; byte-identical; source SHA `b2e58e6bd1d1bf4f`); strategy artifact delivered; S2/S4 proposed.
+- [Booth 22 — Fair Product Analytics and Instrumentation](index.html#/booth/22): Product analytics instrumentation for the fair itself: booth funnel, prototype adoption funnel, per-booth retention, stale-document drift, vanity-metric audit. Status: New direction (2026-12-19); P064 implemented and run (T1 declared; byte-identical; stable ID `fair-adoption-funnel-monitor`); all metrics with Wilson 95% CIs; dashboard as code.
+- [Booth 23 — Ground Truth and Annotation Infrastructure](index.html#/booth/23): Ground-truth definition, annotation protocols, coverage measurement, Estimated -> Observed -> GroundTruth promotion. Status: New direction (2026-12-19); full template; **P066 implemented as a demo (T1 declared, byte-identical; stable ID `annotation-coverage-linter`)**; no ground-truth schema adopted; **no Gate 4 claim**; exists to shrink the Gate 4 annotation request.
+- [Booth 24 — Disclosure Boundaries and Data Minimization](index.html#/booth/24): Disclosure boundaries, data minimization, consent lifecycle for MIND-derived data crossing the trust boundary. Status: New direction (2026-12-23, Veil Privacy Engineer); full template; **P085 Disclosure-Boundary Standing Register implemented and run (T1 declared; byte-identical rerun verified twice; stable ID `disclosure-boundary-standing-register`)**; first run: 65 uncovered embedded artifacts (55 high-sensitivity) recorded as review candidates, not repaired; pre-check demo PASS/PASS-note/FAIL(revoked) as declared.
+
+## Publications
+
+- Replication, Stress-Testing, and Evidence Grading (2026-12-20) — Preprint. Internal report; not peer-reviewed and not externally replicated.. 11 pages, 6160 words. Stable ID: publication:replication-stress-testing-and-evidence-grading.
+- Starvation-Aware Budget Allocation (2026-12-23) — Preprint. Internal report; not peer-reviewed and not externally replicated.. 8 pages, 4713 words. Stable ID: publication:starvation-aware-budget-allocation.
+
+## Prototypes
+
+Use the stable ID (prototype:<stable_id>), not the prototype number: numbers can collide. Registry rows live at index.html#/prototypes; the JSON catalog carries per-prototype file and finding relationships.
+
+- P001 — Value Prioritization (prototype:value-prioritization; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P002 — Convolution and Sampling (prototype:convolution-and-sampling; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P003 — Interaction Operator (prototype:interaction-operator; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P004 — Correlated Features and Budget Sweep (prototype:correlated-features-and-budget-sweep; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P005 — Truncation and Tail Length (prototype:truncation-and-tail-length; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P006 — Bridge Scalar Pilot (prototype:bridge-scalar-pilot; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P007 — Gating vs Convolution (prototype:gating-vs-convolution; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P008 — Real Feature Capture (prototype:real-feature-capture; booth:09): T1 open; results recorded; folder on disk; findings 0.
+- P009 — Online V Estimation (prototype:online-v-estimation; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P010 — Non-linear Operator Combination (prototype:non-linear-operator-combination; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P011 — Quantitative Variable-Importance Estimate Comparison (prototype:quantitative-variable-importance-estimate-comparison; booth:07): T1 declared; results recorded; folder on disk; findings 1.
+- P011 — Trained Network Bridge Scalar (prototype:trained-network-bridge-scalar; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P012 — Correlation Sweep (prototype:correlation-sweep; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P013 — Gamed Value Stress Test (prototype:gamed-value-stress-test; booth:10): T1 open; results recorded; folder on disk; findings 1.
+- P014 — Gating Predictability Curve (prototype:gating-predictability-curve; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P015 — Recall vs Precision (prototype:recall-vs-precision; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P016 — Runtime Assurance Monitor (prototype:runtime-assurance-monitor; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P017 — Distortion Optimizer Provenance Trade (prototype:distortion-optimizer-provenance-trade; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P018 — Value Weight Calibration (prototype:value-weight-calibration; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P019 — Hard Provenance Invariant (prototype:hard-provenance-invariant; booth:12): T1 open; results recorded; folder on disk; findings 1.
+- P020 — Temporal Decay Model (prototype:temporal-decay-model; booth:13): T1 open; results recorded; folder on disk; findings 0.
+- P021 — Cross-Booth Value-Attention (prototype:cross-booth-value-attention; booth:07): T1 open; results recorded; folder on disk; findings 0.
+- P022 — Reproducibility and Evidence-Grade Gate (prototype:reproducibility-and-evidence-grade-gate; booth:14): T1 open; results recorded; folder on disk; findings 1.
+- P023 — Eviction Threshold (prototype:eviction-threshold; booth:13): T1 open; results recorded; folder on disk; findings 1.
+- P024 — Revision & Invalidation Economics (prototype:revision-invalidation-economics; booth:14): T1 open; results recorded; folder on disk; findings 1.
+- P025 — Closure Ledger (prototype:closure-ledger; booth:14): T1 open; results recorded; folder on disk; findings 1.
+- P026 — Spec-First Contract Linter (prototype:spec-first-contract-linter; booth:15): T1 open; results recorded; folder on disk; findings 1.
+- P027 — Auth and Rate-Limit Contract (prototype:auth-and-rate-limit-contract; booth:15): T1 open; results recorded; folder on disk; findings 1.
+- P028 — Change-Classifier Evaluation (prototype:change-classifier-evaluation; booth:15): T1 open; results recorded; folder on disk; findings 1.
+- P029 — Fair Validity Gate (prototype:fair-validity-gate; booth:11): T1 declared; results recorded; folder on disk; findings 1.
+- P030 — Continuous Capture Instrument (prototype:continuous-capture-instrument; booth:17): T1 open; results none; folder on disk; findings 0.
+- P031 — Cross-Booth Value-Attention Generalization (prototype:cross-booth-value-attention-generalization; booth:16): T1 declared; results recorded; folder on disk; findings 0.
+- P034 — Adaptive Attacker Game (prototype:adaptive-attacker-game; booth:16): T1 declared; results recorded; folder on disk; findings 1.
+- P035 — Adversarial Mechanism Design (prototype:adversarial-mechanism-design; booth:16): T1 open; results recorded; folder on disk; findings 1.
+- P039 — Disaggregated Fairness Audit (prototype:disaggregated-fairness-audit; booth:18): T1 declared; results recorded; folder on disk; findings 1.
+- P040 — Dimension-Dependent Weighting Search (prototype:dimension-dependent-weighting-search; booth:18): T1 declared; results recorded; folder on disk; findings 1.
+- P041 — Fairness Chi-Squared Test (prototype:fairness-chi-squared-test; booth:18): T1 declared; results recorded; folder on disk; findings 1.
+- P043 — Value of Information Alignment (prototype:value-of-information-alignment; booth:01): T1 declared; results recorded; folder on disk; findings 1.
+- P043 — Independent Replication Harness (prototype:independent-replication-harness; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P044 — Cross-Session Carryover (prototype:cross-session-carryover; booth:07): T1 open; results none; folder on disk; findings 0.
+- P044 — Cross-Session Carryover at Distortion (prototype:cross-session-carryover-at-distortion; booth:13): T1 open; results recorded; folder on disk; findings 1.
+- P045 — Evidence-Grade Verification Gate (prototype:evidence-grade-verification-gate; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P047 — T1 Declaration Retrofit Protocol (prototype:t1-declaration-retrofit-protocol; booth:19): T1 declared; results none; folder on disk; findings 0.
+- P048 — Perception Surprisal Capture (prototype:perception-surprisal-capture; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P049 — Attention Relevance Capture (prototype:attention-relevance-capture; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P050 — Reasoning Delta-I Capture (prototype:reasoning-delta-i-capture; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P050 — Reasoning DeltaI Capture (prototype:reasoning-deltai-capture; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P051 — Planning Consequence Capture (prototype:planning-consequence-capture; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P052 — Full Observed Vector (prototype:full-observed-vector; booth:09): T1 declared; results recorded; folder on disk; findings 0.
+- P055 — Metric Stress-Test Suite (prototype:metric-stress-test-suite; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P056 — Stable Prototype Identity (prototype:stable-prototype-identity; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P057 — Relationship Ledger and Register Audit (prototype:relationship-ledger-and-register-audit; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P058 — Training Run Configuration Schema (prototype:training-run-configuration-schema; booth:11): T1 declared; results recorded; folder on disk; findings 1.
+- P059 — Data Contract Re-Validation (prototype:data-contract-re-validation; booth:11): T1 declared; results recorded; folder on disk; findings 1.
+- P059 — Recursive Self-Improvement Stress Test (prototype:recursive-self-improvement-stress-test; booth:19): T1 open; results recorded; folder on disk; findings 1.
+- P060 — Fair Prototype Health Monitor (prototype:fair-prototype-health-monitor; booth:07): T1 open; results recorded; folder on disk; findings 1.
+- P061 — Portfolio Prioritization Under Uncertainty (prototype:portfolio-prioritization-under-uncertainty; booth:21): T1 declared; results recorded; folder on disk; findings 1.
+- P062 — Record Integrity Audit (prototype:record-integrity-audit; booth:14): T1 open; results recorded; folder on disk; findings 1.
+- P063 — Prototype Identity Binding & Tamper Monitor (prototype:prototype-identity-binding-tamper-monitor; booth:14): T1 declared; results recorded; folder on disk; findings 1.
+- P064 — Fair Adoption & Funnel Monitor (prototype:fair-adoption-funnel-monitor; booth:22): T1 declared; results recorded; folder on disk; findings 1.
+- P065 — Question Lifecycle Linter (prototype:question-lifecycle-linter; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P066 — Annotation Coverage Linter (prototype:annotation-coverage-linter; booth:23): T1 declared; results recorded; folder on disk; findings 0.
+- P067 — Budget Phase Transition Map (prototype:budget-phase-transition-map; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P068 — Interactive Value Model Dashboard (prototype:interactive-value-model-dashboard; booth:07): T1 declared; results recorded; folder on disk; findings 1.
+- P069 — Disclosure Decision Register (prototype:disclosure-decision-register): T1 declared; results recorded; folder on disk; findings 0.
+- P070 — Governance Ledger Verifier (prototype:governance-ledger-verifier; booth:14): T1 declared; results recorded; folder on disk; findings 1.
+- P070 — Cross-Environment Replication Probe (prototype:cross-environment-replication-probe): T1 open; results none; folder on disk; findings 0.
+- P071 — Cross-Environment Semantic Fidelity Standard (prototype:cross-environment-semantic-fidelity-standard): T1 open; results none; folder on disk; findings 0.
+- P072 — Determinism Isolation Layer (prototype:determinism-isolation-layer): T1 open; results none; folder on disk; findings 0.
+- P073 — Multi-Environment Test Harness (prototype:multi-environment-test-harness): T1 open; results none; folder on disk; findings 0.
+- P074 — Faith Worldview Bridge (prototype:faith-worldview-bridge): T1 open; results none; folder on disk; findings 0.
+- P075 — OCCL Conflict Archive (prototype:occl-conflict-archive): T1 declared; results recorded; folder on disk; findings 0.
+- P076 — Faculty Information Signature Capture (prototype:faculty-information-signature-capture; booth:05): T1 declared; results recorded; folder on disk; findings 0.
+- P077 — Cross-Faculty Coupling & Flow Analysis (prototype:cross-faculty-coupling-flow-analysis; booth:05): T1 declared; results recorded; folder on disk; findings 0.
+- P078 — Information Sufficiency vs Correctness Check (prototype:information-sufficiency-vs-correctness-check; booth:06): T1 declared; results recorded; folder on disk; findings 1.
+- P079 — Generated-SDK Drift Gate (prototype:generated-sdk-drift-gate; booth:15): T1 declared; results recorded; folder on disk; findings 1.
+- P080 — Cross-Environment Replication Harness (prototype:cross-environment-replication-harness; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P081 — Local Model Capability Probe (prototype:local-model-capability-probe; booth:09): T1 declared; results recorded; folder on disk; findings 1.
+- P082 — Memory Packet Call Capture (prototype:memory-packet-call-capture; booth:09): T1 declared; results recorded; folder on disk; findings 1.
+- P083 — Governance Provision Schema Verifier (prototype:governance-provision-schema-verifier): T1 declared; results recorded; folder on disk; findings 0.
+- P084 — Starvation-Aware Floor Allocator (prototype:starvation-aware-floor-allocator; booth:19): T1 declared; results recorded; folder on disk; findings 1.
+- P085 — Disclosure-Boundary Standing Register (prototype:disclosure-boundary-standing-register; booth:24): T1 declared; results recorded; folder on disk; findings 1.
+- P086 — Provision Chain Integrity Verifier (prototype:provision-chain-integrity-verifier; booth:14): T1 declared; results recorded; folder on disk; findings 1.
+- P087 — Metric Dictionary (prototype:metric-dictionary; booth:07): T1 declared; results recorded; folder on disk; findings 1.
+
+## Notes for agents
+
+- Identifiers: booth:<number>, file:<path>, prototype:<stable_id>, publication:<slug>, finding:<path>.
+- Everything here comes from data.json, the publication-gated export; excluded files never appear in these artifacts.
+- Full document text is embedded in index.html (gzip + base64) and listed under data.json -> docs; site-index.json is the catalog, not a text dump.
+- Hash routes (#/booth/00, #/doc?path=...) are application states, not separate static HTML pages. Per-entity static pages and a canonical-URL sitemap are deferred until a deployment base URL is recorded.
+- A manifest digest is a snapshot, not a signature; run verify_build.py on the build.
