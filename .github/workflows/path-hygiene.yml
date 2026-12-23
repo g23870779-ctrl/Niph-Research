@@ -38,7 +38,6 @@ jobs:
               return;
             }
 
-            // Build signatures from characters so this scanner does not match its own source.
             const bs = String.fromCharCode(92);
             const fs = String.fromCharCode(47);
             const dq = String.fromCharCode(34);
@@ -47,9 +46,6 @@ jobs:
             const windowsPath = new RegExp(
               "\\b[A-Za-z]:" + "[" + bs + fs + "]" +
               "[^\\r\\n\\t" + dq + sq + "<>|]+"
-            );
-            const uncPath = new RegExp(
-              bs + bs + "[^" + bs + "\\s]+" + bs + bs + "[^" + bs + "\\s]+"
             );
             const homeRelativePath = new RegExp(
               "(^|[^~])~[" + bs + fs + "][^\\s" + dq + sq + "<>|]+"
@@ -61,6 +57,43 @@ jobs:
               fs + "mnt" + fs,
               fs + "tmp" + fs,
             ];
+            const boundaryChars = [" ", "\t", "\r", "\n", dq, sq, "=", ":", "(", "[", "{", ","];
+            const isBoundary = c => c === undefined || boundaryChars.includes(c);
+
+            function findUncPath(line) {
+              for (let i = 0; i < line.length - 3; i++) {
+                if (
+                  line.charCodeAt(i) !== 92 ||
+                  line.charCodeAt(i + 1) !== 92 ||
+                  !isBoundary(line[i - 1])
+                ) continue;
+
+                let j = i + 2;
+                const serverStart = j;
+                while (
+                  j < line.length &&
+                  line.charCodeAt(j) !== 92 &&
+                  !/[\\s"'<>|]/.test(line[j])
+                ) j++;
+
+                if (
+                  j === serverStart ||
+                  j >= line.length ||
+                  line.charCodeAt(j) !== 92
+                ) continue;
+
+                j++;
+                const shareStart = j;
+                while (
+                  j < line.length &&
+                  line.charCodeAt(j) !== 92 &&
+                  !/[\\s"'<>|,;)]/.test(line[j])
+                ) j++;
+
+                if (j > shareStart) return line.slice(i, j);
+              }
+              return null;
+            }
 
             const findings = [];
             let scanned = 0;
@@ -86,14 +119,13 @@ jobs:
               scanned += 1;
 
               for (const [index, line] of text.split(/\r?\n/).entries()) {
-                if (
+                const match =
                   windowsPath.test(line) ||
-                  uncPath.test(line) ||
                   homeRelativePath.test(line) ||
-                  localRoots.some(root => line.includes(root))
-                ) {
-                  findings.push(item.path + ":" + (index + 1));
-                }
+                  localRoots.some(root => line.includes(root)) ||
+                  findUncPath(line);
+
+                if (match) findings.push(item.path + ":" + (index + 1));
               }
             }
 
