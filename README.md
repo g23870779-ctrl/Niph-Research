@@ -1,5 +1,3 @@
-# Niph Research
-
 **Simulate causes, not stories.**
 
 Niph Research explores the frontiers of artificial intelligence, information, neural architectures, cognition, and agent systems.
@@ -25,3 +23,176 @@ The exhibition is updated by rebuilding and publishing the approved HTML output.
 ---
 
 **Niph Research — Exploring the frontier of the frontier.**
+
+
+# Fair exhibition — offline build
+
+A self-contained, read-only exhibition of the Niph Research Science Fair. Open `index.html` in a browser: no server, no network, no install.
+
+## Files
+
+| File                                               | Role                                                                                                                                                                             |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `index.html`                                       | The shipped page. CSS, JS, the machine-readable JSON-LD and the whole archive are inlined; works from `file://`.                                                                 |
+| `template.html`                                    | Page shell with `/*__STYLE__*/`, `/*__JSONLD__*/`, `/*__APP__*/` and `__ARCHIVE_B64__` placeholders.                                                                             |
+| `style.css`                                        | Presentation source.                                                                                                                                                             |
+| `app.js`                                           | Behaviour source: routing, views, search, markdown reader, drawer.                                                                                                               |
+| `build.py`                                         | Inventories the fair folder and writes `data.json` + `archive.b64`. Read-only with respect to the fair folder.                                                                   |
+| `publish_machine.py`                               | Reads only the internal `data.json` export and writes `site-index.json`, `site-index.jsonld` and `llms.txt`; `--base-url` optionally adds `sitemap.xml`.                         |
+| `make.py`                                          | Regenerates the machine layer from `data.json`, inlines the JSON-LD, and assembles `index.html`; runs `security_check.py` before and after.                                      |
+| `security_check.py`                                | Build gate: index scope, executable HTML in documents, and the built-page escape helper.                                                                                         |
+| `verify_build.py`                                  | Independent verifier: recomputes SHA-256 for every indexed file, checks the archive, index and machine artifacts, and can compare against an anchor log outside the fair folder. |
+| `MACHINE-READABLE-LAYER.md`                        | Schema, identifiers, disclosure safeguard, regeneration order, and limits of the machine-readable layer.                                                                         |
+| `site-index.json`, `site-index.jsonld`, `llms.txt` | Generated machine-readable artifacts (not hand-edited).                                                                                                                          |
+| `README-PUBLICATION.txt`, `VERIFY-REPORT.txt`      | Human-readable publication summary and verification snapshot for the last build.                                                                                                 |
+
+## Rebuild
+
+From this folder:
+
+```
+python build.py            # filter the fair folder through PEP-FAIR-001; write data.json + archive.b64
+python make.py             # regenerate the machine layer, embed JSON-LD, write index.html (security gate pre/post)
+python publish_machine.py --check   # optional: confirm the sibling artifacts match data.json without writing
+python verify_build.py     # manifest, archive, index, machine layer, drift
+```
+
+`build.py` walks `Niph Research Science Fair` and writes `data.json` (internal, human-inspectable) and `archive.b64` (gzip + base64, embedded in the page). It also computes a SHA-256 for every indexed file and records the manifest digest in `data.json` → `meta.manifest`.
+
+`publish_machine.py` reads only `data.json` and writes the machine-readable layer beside the page: `site-index.json` (catalog), `site-index.jsonld` (schema.org graph) and `llms.txt` (agent entry point). It validates counts, unique IDs, booth counts, the exact approved file set and every relationship before writing. With `--base-url` it also writes `sitemap.xml`; without one it writes no sitemap and says so. `#/data` inside the page describes the layer and links to the artifacts. `data.json` is an internal build input, not a deployed artifact: the machine-readable layer is the three sibling files above. See `MACHINE-READABLE-LAYER.md`.
+
+`make.py` calls `publish_machine.py` so the sibling artifacts and the embedded JSON-LD cannot fall behind `data.json`, then produces `index.html` from `template.html`, `style.css`, `app.js` and `archive.b64`. It runs `security_check.py` **before** assembling and again **after** writing the page, and aborts the build (non-zero exit) if the checker reports any finding, so a document with executable HTML cannot ship by accident. Pass `--skip-security` to bypass the gate in an emergency; it prints a loud warning when used.
+
+`make.py` does not rescan the fair folder. For a fixed `data.json`/`archive.b64` it is deterministic: rebuilding unchanged sources reproduces the same `index.html` SHA-256. A full rebuild runs `build.py` first; `build.py` refreshes `meta.generated`, so the page's "Updated" date and the `data.json`/archive bytes advance by design, while the manifest digest changes only if indexed files changed.
+
+`verify_build.py` is a separate checker, not a wrapper around `build.py`. It re-reads the fair folder, recomputes every hash, and fails on a changed, missing or new file; it checks that `archive.b64` decompresses to exactly `data.json` and that `index.html` carries that archive. It also checks the machine layer against `data.json` (counts, exact file set, unique IDs, manifest digest, JSON-LD graph, embedded JSON-LD equality, `llms.txt` entry points) and scans the JSON path fields and `llms.txt` for any path excluded on disk. `python verify_build.py --record-anchor` appends the build's hashes and manifest to an append-only anchor log outside the fair folder`--check-anchor` compares the current build with the last anchor and reports what changed; `--report VERIFY-REPORT.txt` writes the human-readable snapshot.
+
+## What is indexed
+
+All files under the fair root except: `MFIT/`, `ingest-logs/`, `__pycache__/`, `.git`, `node_modules`, `Protected`, `fair-exhibition/` and `.agents/`. Files named `nul` (a Windows device name, not a file) are skipped. Text files of 200 KB or less are embedded as searchable text; larger files are indexed by metadata only and show a "no text preview" state in the drawer. PDFs are read for text and metadata and appear on the Publications page when they clear the publication rule.
+
+Publication exclusions then apply (PEP-FAIR-001, enforced by `build.py`): Outside Contributions, logs, raw prompt/completion records, record-shaped data files, personal-data patterns, and registered protected concepts at R0 are default-denied and never reach `data.json → meta.files`, the archive, or the page. The per-class counts live in `data.json → meta.publication` / `meta.exclusions`; the protected-concept register is maintained outside the fair folder at `[local protected-concept register location omitted]`. Excluded files exist on disk; they are not published.
+
+## Public path hygiene
+
+Public repository files must not expose absolute workstation paths, local usernames or home directories, drive-letter locations, network shares, or machine-specific cache and state locations. Use repository-relative paths for public structure. When an internal location is not useful to readers, describe the component by role and omit its local location.
+
+The `Public path hygiene` workflow scans tracked text files on pushes and pull requests. A failing check must be treated as a publication blocker: remove or generalize the location and rerun the check before release. Direct pushes can become visible before a workflow finishes, so new material must be checked before it is pushed.
+
+## Publications
+
+`#/publications` lists the fair’s PDFs that have cleared the publication rule, and only those. At build time `build.py` reads each included PDF (pypdf) and records its title, author, subject, date, page count, word count and an opening passage — taken from the Abstract when the PDF has one, otherwise from the head of the document. The page shows a card per publication with those facts, a downloadable copy of the PDF, and a "Read the text" action that opens the extracted text in the existing reader. PDF bytes are embedded in the archive so downloads work offline; only included PDFs are embedded, so nothing held back by the rule can reach the page through this route either.
+
+The two routes are deliberately separate: the archive lists every indexed file by name, type and size, including PDFs that are not displayed as publications. A PDF missing the page is one that failed PEP-FAIR-001 (for example over the 200 KB publication limit, or carrying a protected-concept marker with no release recorded) — it stays in the research folder and is not linked here.
+
+PDFs without a text layer (typically scans) still appear with their page count, but with an empty excerpt and no readable text; the build logs nothing for them, so check the page if one looks thin.
+
+## Machine-readable layer
+
+The page has a second representation built from the same approved export: `data.json`, the PEP-FAIR-001 approved build export written by `build.py`. It is internal (it carries the full approved text and build provenance), and it is not deployed. `publish_machine.py` never opens the fair folder, so excluded files cannot enter the catalog.
+
+- `site-index.json` (`niph-fair/site-index/1.0`) — catalog of 24 booths, every indexed file, 81 prototype registry rows, findings, and the cleared publications, with stable IDs (`booth:<number>`, `file:<path>`, `prototype:<stable_id>`, `finding:<path>`, `publication:<slug>`) and explicit relationship arrays. Catalog only; full text stays in `data.json → docs`.
+- `site-index.jsonld` — schema.org graph (`Organization`, `WebSite`, `DataCatalog`, `ScholarlyArticle`, `CollectionPage`, `SoftwareSourceCode`), also embedded in the `<head>` of `index.html`.
+- `llms.txt` — concise entry points, routes, booths, publications and prototype list for AI agents.
+- `#/data` — an in-page view with the counts, links to the sibling artifacts, identifier rules, generation/verification order, and abbreviated live sample records from the embedded index.
+
+No `sitemap.xml` is written because the fair records no canonical deployment base URL; hash routes are application states, not separate static pages. Per-entity static HTML pages are not generated yet. Neither omission blocks agents from using the catalog and JSON-LD now, and both are stated in `MACHINE-READABLE-LAYER.md` rather than implied away.
+
+### Deploying the machine layer
+
+Upload these files beside `index.html`, keeping the relative links intact:
+
+| Deploy | Why |
+|---|---|
+| `index.html` | The exhibition; the JSON-LD graph is embedded in its `<head>`. |
+| `site-index.json` | The catalog the JSON-LD advertises as `DataCatalog`. |
+| `site-index.jsonld` | The standalone graph, linked from `#/data`. |
+| `llms.txt` | Agent entry point. |
+| `MACHINE-READABLE-LAYER.md` | Layer specification, linked from `#/data`. |
+
+Do **not** deploy `data.json` or `archive.b64`: they are internal build inputs. `data.json` carries the full approved text and build provenance, and `archive.b64` is already embedded in `index.html`. `robots.txt` and `sitemap.xml` are optional; the sitemap needs a canonical base URL.
+
+## Relocation
+
+`index.html` lives in `<fair>/fair-exhibition/`. Raw-file links are relative (`../…`), so moving the whole fair folder keeps them working. Copying `index.html` elsewhere breaks raw links; the embedded document viewer still works.
+
+Absolute local paths (including the fair root) are redacted at build time as `[local path redacted]`; navigation never depended on them. `verify_build.py` checks the published text and the machine artifacts for any that remain.
+
+## Integrity
+
+Every indexed file carries a SHA-256 hash recorded at build time, and the manifest digests the full set (`data.json` → `meta.manifest`). `verify_build.py` recomputes the hashes from the fair folder and compares them with the manifest; it also checks that the archive decompresses to `data.json` and that `index.html` carries that archive.
+
+What it catches: edits after the build, files removed from the fair, files added since the build, and an archive or index that no longer matches `data.json`.
+
+What it does not prove: a manifest is a snapshot, not a signature. It cannot catch a coordinated rewrite of the sources, the manifest and the anchor together; that needs an external signature or an anchor the fair folder cannot reach. The anchor log lives outside the fair folder, but it is not signed.
+
+The stale filter ("Untouched 30+ days") uses file mtimes. A preserved or synthetic mtime can lie; the hash is the real check. The current build reports 0 files untouched 30+ days (346 indexed files).
+
+## Check it
+
+- Run `python security_check.py`: it should print PASS (index scope clean, no executable HTML outside code, build output has the escape helper). `--self-test` proves the checker catches a canary document.
+- Run `python verify_build.py`: it should print PASS and the manifest digest. `--check-anchor` should report that the current build matches the anchored build.
+- Open `#/data` (sidebar **Research data** or mobile **Data**): counts, artifact links (`site-index.json`, `site-index.jsonld`, `llms.txt`, `MACHINE-READABLE-LAYER.md`), identifier rules, and the catalog preview should render, with `sitemap.xml` marked not generated. `python publish_machine.py --check` should pass; `verify_build.py` re-checks the embedded JSON-LD against `site-index.jsonld`, confirms no path excluded on disk appears in the machine artifacts, and confirms no absolute local path appears there either.
+- Open `#/visit` (the Guide): the Build integrity section shows this build's manifest digest, whether it matches the anchored build outside the fair folder, the staleness count, and the SHA-256 of the exhibition's own sources.
+- Open `index.html`; the top bar should show the file and booth counts and the build date.
+- Open `#/visit` (or the **Guide** entry in the sidebar / mobile nav): the orientation page should show the booth template, the four questions for judging a claim, the fair's working standards, and the snapshot note. The numbers in its stat grid should match the top bar.
+- Rebuild with `make.py` and confirm the SHA-256 of `index.html` is unchanged.
+- At 1280, 900 and 390 px: no horizontal scroll; the route cards go from 3 across down to 1 on narrow screens.
+- Drawer: Tab cycles inside, Escape closes and returns focus to the row that opened it. Raw-text previews: Tab reaches the scroll container (focus outline shown), arrow keys and PageUp/PageDown scroll it, and resume reading restores its scroll position for raw documents as well as markdown.
+- Reading progress: the thin accent line under the drawer header fills as the document scrolls (open a long document, scroll to the middle, then toggle **Reading mode** and confirm it re-fills for the new column width).
+- Back to top: scroll a long route; the round button appears at the bottom right after 600px, disappears while the drawer is open, and returns to the top with focus on the main region.
+- Archive: filter by booth, type and sort; the count line reads "N of M files". "Untouched 30+ days" narrows the list; Clear restores all rows.
+- Search: two or more characters; clearing returns to the previous view.
+- Deep links: open `#/doc?path=<path>&h=<slug>` — the drawer opens scrolled to that section and its TOC entry is highlighted. Clicking a TOC entry scrolls the drawer and rewrites the address bar to a section link (`#/doc?path=...&h=<slug>`) without leaving the document.
+- Resume reading: scroll the drawer, close it, reopen — the drawer returns to the saved position. The Guide's **Resume reading** button jumps to the last saved document and position. **Clear reading trail** also clears saved positions.
+- Reading trail: open a document; a **Continue** group appears in the sidebar, the Guide's **Your reading trail** lists it, and **Clear reading trail** empties both. It is kept in `localStorage`; the fair folder is untouched.
+- Reading mode: the reader's **Reading mode** button widens the drawer and enlarges the text; press it again to return.
+- Keyboard: focus an archive row and press `j` / `k` to move down / up the list; `/` focuses search, `Esc` closes the reader.
+- Mobile nav: every button (Exhibit, Findings, Publications, Guide, Overview, Archive, Prototypes, Data) changes the route and updates the active state.
+- Prototype registry (`#/prototypes`): the coverage table counts every row once by T1/results status; the filters narrow the table and update the row count; the CSV export matches the current filter.
+- Prototype outcomes (`#/visit`): two cards — results by T1 status (grouped bar) and registry flags (limitations/self-bootstrap) — each with a legend and a visually hidden table twin.
+- Appearance (`#/` and mobile): the sidebar **Appearance** switch (or the mobile **Color theme** select) offers Light, Dark, Contrast; the choice is stored in `localStorage`, applied before first paint, and the charts redraw. Scrollable table areas (horizontal or vertical overflow) are keyboard-focusable (`Tab` into them, arrow keys scroll).
+- Print: any route prints clean paper — chrome (topbar, sidebar, mobile nav, scrim, toasts) is hidden, tables wrap to the page, charts avoid page breaks; an open drawer prints the document alone. A dark or contrast theme switches to light for the print and restores afterwards without touching the saved choice.
+
+## Known limits
+
+- Single file, single user, read-only. No login, no writes, no collaboration.
+- The archive is a snapshot at build time; fair edits need a rebuild to appear.
+- Reading state (trail, reading mode) lives in the browser's `localStorage`: per browser and per origin, lost when storage is cleared or unavailable.
+- Appearance follows the OS preference at first visit (no saved choice) and a manual switch persists; a saved choice wins over the OS. There is no forced-colors/high-contrast mode pass and no manual screen-reader walkthrough (an accessibility-tree simulation and keyboard-only walkthrough were run 2026-12-23 instead; NVDA/VoiceOver remain unpaid). The 2026-12-23 axe-core 4.14.1 audit of `#/`, `#/overview`, `#/index`, `#/findings`, `#/prototypes`, `#/publications` and `#/data` found 0 violations, re-confirmed after the 2026-12-23 contrast pass; axe still reports incomplete color-contrast groups where it could not determine the background: `#/index` (346 decorative `aria-hidden` row arrows plus 4 toolbar controls human-checked PASS at ≥3:1 boundaries and ≥4.5:1 text), `#/prototypes` (81 decorative `aria-hidden` arrows) and `#/publications` (6 nodes human-checked PASS). These are not violations; the human contrast pass is done (ink 14.02:1 on paper; toolbar select borders raised to 4.27:1 light / 3.66:1 dark via `--line-3`). Superseded: appearance was a manual choice only, and no human contrast pass had been done.
+- The manifest is a snapshot, not a signature. It catches post-build drift, not a coordinated rewrite of the sources, manifest and anchor.
+- The stale filter uses mtimes; a preserved or synthetic mtime can make a file look old or new. The hash is authoritative.
+- Markdown is rendered by a small built-in reader (headings, lists, tables, fenced code, links, images). It is not a full Markdown implementation.
+- Raw links assume the page stays inside `<fair>/fair-exhibition/`.
+- Machine-readable artifacts describe the approved export as a snapshot. Per-entity static HTML pages and `sitemap.xml` are not generated yet (no canonical deployment base URL is recorded). The catalog does not duplicate document text, and it cannot report per-file redaction status because `data.json` exports only the build-wide redaction count.
+- `publish_machine.py` reads only `data.json`; if `build.py` has not run after fair-folder changes, the generated layer describes the older export. `verify_build.py` catches that drift against the current fair folder.
+
+## Security
+
+The reader inserts markdown into the page with `innerHTML`. Raw HTML in a
+document (`<img src=x onerror=...>`, `<svg onload=...>`) would therefore run
+script in the visitor's browser. Documents are now escaped once, inside inline
+formatting, before any markup is generated: `<`, `>` and `&` in a document can
+only ever appear as text. Block structure is parsed from the raw source first,
+so blockquotes, headings, lists, tables and fenced code still work as before.
+
+Two things this does not do, deliberately: it does not render raw HTML when an
+author asks for it (there is no allowlist sanitizer), and it does not touch the
+archive — only how documents are rendered.
+
+`python security_check.py` gates all of that on every build: it verifies the
+index scope, scans every markdown document for executable HTML outside code
+spans, checks that the non-markdown raw-text branch escapes, and checks the
+built page contains the escape helper. `--self-test` feeds it a canary and
+confirms the checker reports it.
+
+Verified on the 2026-12-23 build: 345 documents, no executable HTML outside code spans;
+a canary document containing `<img src=x onerror=...>` and an `<svg onload=...>`
+renders that markup as literal text and does not execute it.
+
+While verifying, a pre-existing defect surfaced and was fixed in the same pass:
+inline code spans (`code`) rendered as empty text — the placeholder index
+was off by one, so the lookup always missed. Code spans now render, wrapped in
+`<code>`. Across a 25-document comparison against the previous build, 11
+documents are byte-identical in text and 14 gain exactly their code-span text;
+no document loses text.# Niph Research

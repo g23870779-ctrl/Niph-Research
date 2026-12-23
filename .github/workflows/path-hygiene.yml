@@ -1,0 +1,78 @@
+name: Public path hygiene
+
+on:
+  push:
+    branches:
+      - "**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: Reject absolute local filesystem paths
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked text files
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+
+          tracked = subprocess.run(
+              ["git", "ls-files", "-z"],
+              check=True,
+              capture_output=True,
+          ).stdout.split(b"\0")
+
+          windows_path = re.compile(
+              r"\b[A-Za-z]:" + r"[\\/][^\r\n\t\"'<>|]+"
+          )
+          unc_path = re.compile(r"\\\\[^\\\s]+\\[^\\\s]+")
+          local_roots = (
+              "/" + "Users" + "/",
+              "/" + "home" + "/",
+              "/" + "root" + "/",
+              "/" + "mnt" + "/",
+              "/" + "tmp" + "/",
+          )
+          home_relative = ("~" + "/", "~" + "\\")
+
+          findings = []
+          for raw_path in tracked:
+              if not raw_path:
+                  continue
+              path = Path(raw_path.decode("utf-8", errors="surrogateescape"))
+              try:
+                  content = path.read_bytes()
+              except OSError as exc:
+                  print(f"Could not read tracked file {path}: {exc}", file=sys.stderr)
+                  sys.exit(2)
+
+              if b"\0" in content:
+                  continue
+
+              decoded = content.decode("utf-8", errors="replace")
+              for line_number, line in enumerate(decoded.splitlines(), 1):
+                  if (
+                      windows_path.search(line)
+                      or unc_path.search(line)
+                      or any(root in line for root in local_roots)
+                      or any(prefix in line for prefix in home_relative)
+                  ):
+                      findings.append(f"{path}:{line_number}")
+
+          if findings:
+              print("Absolute local filesystem paths detected:")
+              for finding in findings:
+                  print(f"  {finding}")
+              sys.exit(1)
+
+          print("Path hygiene passed: no absolute local filesystem paths found.")
+          PY

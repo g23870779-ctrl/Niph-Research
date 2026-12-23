@@ -1,0 +1,27 @@
+Niph Research Science Fair — exhibition build verify report
+Report generated: 2026-12-23T18:52:18+00:00
+Root: local Science Fair workspace
+Indexed files: 347
+Publication: included=347 excluded=341 redacted=27 registrySha256=b70e4cff0aec43fa270d2be5a604c1f4982530b5b4094642116504696b1a4843
+Manifest algorithm: sha256
+Manifest digest: 48680401ffdee81845015cad3463b9320b4bd8f6cfbfa229f7433570a13652b2
+Manifest file count: 347
+data.json sha256: 2236fc976a96ac2a1f5d646fb0d460093bd6eeb4e03ee8469793058ee6d874c4
+archive.b64 sha256: ceba0e4e42407b91e174574cd15a1183d65770d74a94835e82b7ec3c3c52ad71
+index.html sha256: dde603e7d046bfef60723c41da3565b52e52a49798c71afc98e91dccbc17687f
+Result: PASS
+
+Anchor comparison (last recorded integrity anchor):
+  recorded at: 2026-12-23T10:31:22+00:00
+  anchor file count: 357
+  anchor manifest digest: 79ef85bbe3daa866129befe145cf9d5daa17483a78803572158371bbe6aff0cc
+  drift since anchor: changed=1 added=3 removed=13
+  changed: Fair Grounds/22 - Fair Product Analytics and Instrumentation/Prototype 064 - Fair Adoption & Funnel Monitor/results.txt
+  added: Niph Research - Publication Standards/Live Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23-data-provenance.md, Niph Research - Publication Standards/Live Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23-disclosure-control.md, Niph Research - Publication Standards/Live Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf
+  removed: Niph Research - Publication Standards/Example/README.md, Niph Research - Publication Standards/LIVE-PUBLICATIONS-CONTRACT.md, Niph Research - Publication Standards/PUBLICATION-LEDGER.json, Niph Research - Publication Standards/PUBLICATION-PIPELINE.md, Niph Research - Publication Standards/Publication Assembly/README.md, Niph Research - Publication Standards/Publication Assembly/Templates/data-provenance-TEMPLATE.md, Niph Research - Publication Standards/Publication Assembly/Templates/disclosure-review-TEMPLATE.md, Niph Research - Publication Standards/Publication Assembly/Templates/manuscript-TEMPLATE.md, Niph Research - Publication Standards/Publication Assembly/Templates/release-decision-TEMPLATE.md, Niph Research - Publication Standards/Publication Assembly/Templates/t1-declaration-TEMPLATE.md, Niph Research - Publication Standards/RFR-Ready-For-Review/DO-NOT-PUBLISH/README.md, Niph Research - Publication Standards/RFR-Ready-For-Review/README.md, Niph Research - Publication Standards/tools/pipeline.py
+
+Scope of this check: manifest matches sources; archive matches data.json; index carries the archive;
+machine layer (site-index.json, site-index.jsonld, llms.txt, embedded JSON-LD) matches data.json and contains no excluded path.
+Limitation: a manifest is a snapshot, not a signature. It catches post-build drift, not a coordinated
+rewrite of the sources, the manifest and the anchor together; that needs an external signature or an anchor
+the fair folder cannot reach.
