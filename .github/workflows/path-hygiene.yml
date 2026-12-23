@@ -15,66 +15,81 @@ jobs:
     name: Reject absolute local filesystem paths
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Scan tracked text files through the GitHub API
+        uses: actions/github-script@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.ref }}
-      - name: Scan tracked text files
-        shell: bash
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-          import subprocess
-          import sys
+          script: |
+            const { owner, repo } = context.repo;
+            const commit = await github.rest.git.getCommit({
+              owner,
+              repo,
+              commit_sha: context.sha,
+            });
 
-          tracked = subprocess.run(
-              ["git", "ls-files", "-z"],
-              check=True,
-              capture_output=True,
-          ).stdout.split(b"\0")
+            const tree = await github.rest.git.getTree({
+              owner,
+              repo,
+              tree_sha: commit.data.tree.sha,
+              recursive: "1",
+            });
 
-          windows_path = re.compile(
-              r"\b[A-Za-z]:" + r"[\\/][^\r\n\t\"'<>|]+"
-          )
-          unc_path = re.compile(r"\\\\[^\\\s]+\\[^\\\s]+")
-          local_roots = (
+            if (tree.data.truncated) {
+              core.setFailed("Repository tree was truncated; refusing to certify an incomplete scan.");
+              return;
+            }
+
+            const windowsPath = /\b[A-Za-z]:[\\/][^\r\n\t"'<>|]+/;
+            const uncPath = /\\\\[^\\\s]+\\[^\\\s]+/;
+            const localRoots = [
               "/" + "Users" + "/",
               "/" + "home" + "/",
               "/" + "root" + "/",
               "/" + "mnt" + "/",
               "/" + "tmp" + "/",
-          )
-          home_relative = ("~" + "/", "~" + "\\")
+            ];
+            const homeRelative = ["~" + "/", "~" + "\\"];
 
-          findings = []
-          for raw_path in tracked:
-              if not raw_path:
-                  continue
-              path = Path(raw_path.decode("utf-8", errors="surrogateescape"))
-              try:
-                  content = path.read_bytes()
-              except OSError as exc:
-                  print(f"Could not read tracked file {path}: {exc}", file=sys.stderr)
-                  sys.exit(2)
+            const findings = [];
+            let scanned = 0;
 
-              if b"\0" in content:
-                  continue
+            for (const item of tree.data.tree) {
+              if (item.type !== "blob") continue;
 
-              decoded = content.decode("utf-8", errors="replace")
-              for line_number, line in enumerate(decoded.splitlines(), 1):
-                  if (
-                      windows_path.search(line)
-                      or unc_path.search(line)
-                      or any(root in line for root in local_roots)
-                      or any(prefix in line for prefix in home_relative)
-                  ):
-                      findings.append(f"{path}:{line_number}")
+              const blob = await github.rest.git.getBlob({
+                owner,
+                repo,
+                file_sha: item.sha,
+              });
 
-          if findings:
-              print("Absolute local filesystem paths detected:")
-              for finding in findings:
-                  print(f"  {finding}")
-              sys.exit(1)
+              if (blob.data.encoding !== "base64") {
+                core.setFailed("Unexpected blob encoding for " + item.path);
+                return;
+              }
 
-          print("Path hygiene passed: no absolute local filesystem paths found.")
-          PY
+              const bytes = Buffer.from(blob.data.content, "base64");
+              if (bytes.includes(0)) continue;
+
+              const text = bytes.toString("utf8");
+              scanned += 1;
+
+              for (const [index, line] of text.split(/\r?\n/).entries()) {
+                if (
+                  windowsPath.test(line) ||
+                  uncPath.test(line) ||
+                  localRoots.some(root => line.includes(root)) ||
+                  homeRelative.some(prefix => line.includes(prefix))
+                ) {
+                  findings.push(item.path + ":" + (index + 1));
+                }
+              }
+            }
+
+            if (findings.length) {
+              core.setFailed(
+                "Absolute local filesystem paths detected:\n" +
+                findings.map(item => "  " + item).join("\n")
+              );
+              return;
+            }
+
+            core.info("Path hygiene passed; scanned " + scanned + " tracked text files.");
