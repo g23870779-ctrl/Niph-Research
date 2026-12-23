@@ -38,17 +38,21 @@ jobs:
               return;
             }
 
-            // Construct path signatures from characters so this scanner does not match itself.
+            // Build signatures from characters so this scanner does not match its own source.
             const bs = String.fromCharCode(92);
             const fs = String.fromCharCode(47);
+            const dq = String.fromCharCode(34);
+            const sq = String.fromCharCode(39);
+
             const windowsPath = new RegExp(
-              "\\b[A-Za-z]:" + "[" + bs + fs + "]" + "[^\\r\\n\\t\\"'<>|]+"
+              "\\b[A-Za-z]:" + "[" + bs + fs + "]" +
+              "[^\\r\\n\\t" + dq + sq + "<>|]+"
             );
             const uncPath = new RegExp(
               bs + bs + "[^" + bs + "\\s]+" + bs + bs + "[^" + bs + "\\s]+"
             );
             const homeRelativePath = new RegExp(
-              "(^|[^~])~[" + bs + fs + "][^\\s\\"'<>|]+"
+              "(^|[^~])~[" + bs + fs + "][^\\s" + dq + sq + "<>|]+"
             );
             const localRoots = [
               fs + "Users" + fs,
@@ -101,4 +105,4 @@ jobs:
               return;
             }
 
-            core.info("Path hygiene passed; scanned " + scanned + " tracked text files.");
+            core.info("Path hygiene passed; scanned " + scanned + " tracked files.");
