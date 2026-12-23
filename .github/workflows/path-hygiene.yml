@@ -38,16 +38,25 @@ jobs:
               return;
             }
 
-            const windowsPath = /\b[A-Za-z]:[\\/][^\r\n\t"'<>|]+/;
-            const uncPath = /\\\\[^\\\s]+\\[^\\\s]+/;
+            // Construct path signatures from characters so this scanner does not match itself.
+            const bs = String.fromCharCode(92);
+            const fs = String.fromCharCode(47);
+            const windowsPath = new RegExp(
+              "\\b[A-Za-z]:" + "[" + bs + fs + "]" + "[^\\r\\n\\t\\"'<>|]+"
+            );
+            const uncPath = new RegExp(
+              bs + bs + "[^" + bs + "\\s]+" + bs + bs + "[^" + bs + "\\s]+"
+            );
+            const homeRelativePath = new RegExp(
+              "(^|[^~])~[" + bs + fs + "][^\\s\\"'<>|]+"
+            );
             const localRoots = [
-              "/" + "Users" + "/",
-              "/" + "home" + "/",
-              "/" + "root" + "/",
-              "/" + "mnt" + "/",
-              "/" + "tmp" + "/",
+              fs + "Users" + fs,
+              fs + "home" + fs,
+              fs + "root" + fs,
+              fs + "mnt" + fs,
+              fs + "tmp" + fs,
             ];
-            const homeRelative = ["~" + "/", "~" + "\\"];
 
             const findings = [];
             let scanned = 0;
@@ -76,8 +85,8 @@ jobs:
                 if (
                   windowsPath.test(line) ||
                   uncPath.test(line) ||
-                  localRoots.some(root => line.includes(root)) ||
-                  homeRelative.some(prefix => line.includes(prefix))
+                  homeRelativePath.test(line) ||
+                  localRoots.some(root => line.includes(root))
                 ) {
                   findings.push(item.path + ":" + (index + 1));
                 }
