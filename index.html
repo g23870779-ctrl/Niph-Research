@@ -4937,7 +4937,7 @@ try {
   --line-2: #c5b497;
   --line-3: #7a6e5c;
   --chev-dark: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6' fill='none'><path d='M1 1l4 4 4-4' stroke='%23a89b85' stroke-width='1.5'/></svg>");
-  --chev-contrast: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6' fill='none'><path d='M1 1l4 4 4-4' stroke='%23ffffff' stroke-width='1.5'/></svg>");
+  --chev-contrast: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6' fill='none'><path d='M1 1l4 4 4-4' stroke='%23b9c7d3' stroke-width='1.5'/></svg>");
   --accent: #9e3a27;
   --accent-soft: #f0ddd4;
   --accent-ink: #7d2d1e;
@@ -5010,39 +5010,45 @@ try {
     --scrim: rgba(0, 0, 0, 0.6);
   }
 
+  /* Contrast: high contrast without the glare of #fff on #000. Hues follow
+     the MIND dashboard's dark palette (navy ground, cyan accent, mint/amber/
+     salmon status), but text and control tokens are raised to WCAG AAA:
+     every text pair is >= 7:1 and interactive borders (--line-3) clear 3:1.
+     Structural lines stay quiet so the page is not a field of white rules.
+     MIND's own muted #8b9bb0 is only 6.78:1 on this ground, hence the lift. */
   html[data-theme="contrast"] {
     color-scheme: dark;
-    --paper: #000;
-    --paper-2: #000;
-    --surface: #000;
-    --surface-2: #000;
-    --surface-3: #0a0a0a;
-    --ink: #fff;
-    --ink-2: #fff;
-    --muted: #fff;
-    --faint: #fff;
-    --line: #fff;
-    --line-2: #fff;
-    --line-3: #fff;
-    --accent: #ffd400;
-    --accent-soft: #1a1a00;
-    --accent-ink: #000;
-    --teal: #00e5b8;
-    --teal-soft: #001a14;
-    --gold: #ffd400;
-    --gold-soft: #1a1a00;
-    --focus: #00c2ff;
-    --ok: #7cff9b;
-    --warn: #ffd400;
-    --bad: #ff6b6b;
-    --card: #000;
-    --border: #fff;
-    --warn-2: #ffd400;
-    --on-accent: #000;
-    --on-accent-hover: #000;
-    --chip-on-ink: #000;
-    --chip-count: #000;
-    --scrim: rgba(0, 0, 0, 0.85);
+    --paper: #0b0f14;
+    --paper-2: #0d1319;
+    --surface: #12181f;
+    --surface-2: #0e141b;
+    --surface-3: #16202a;
+    --ink: #f2f7fa;
+    --ink-2: #dbe6ee;
+    --muted: #b9c7d3;
+    --faint: #a3b4c1;
+    --line: #26313b;
+    --line-2: #35434f;
+    --line-3: #6b8090;
+    --accent: #24c8db;
+    --accent-soft: #0d2a30;
+    --accent-ink: #8fe8f2;
+    --teal: #4fd1a5;
+    --teal-soft: #0e2420;
+    --gold: #f0b429;
+    --gold-soft: #2a2110;
+    --focus: #9fd9e2;
+    --ok: #4fd1a5;
+    --warn: #f0b429;
+    --bad: #ff7b8f;
+    --card: #12181f;
+    --border: #5a6b7a;
+    --warn-2: #f0b429;
+    --on-accent: #041014;
+    --on-accent-hover: #041014;
+    --chip-on-ink: #f2f7fa;
+    --chip-count: #b9c7d3;
+    --scrim: rgba(2, 6, 10, 0.8);
   }
 
 * { box-sizing: border-box; }
@@ -7499,6 +7505,19 @@ html[data-theme="contrast"] .pill-ok { background: #1b2b27; color: #c4e6dc; }
 html[data-theme="dark"] .pill-warn,
 html[data-theme="contrast"] .pill-warn { background: #3a3118; color: #f0e2b0; }
 
+/* Contrast keeps the MIND navy family for pills too; every pair is >= 10:1. */
+html[data-theme="contrast"] .pill-complete,
+html[data-theme="contrast"] .pill-ok { background: #12302a; color: #b5f0d9; }
+html[data-theme="contrast"] .pill-ready,
+html[data-theme="contrast"] .pill-warn { background: #332a10; color: #ffe3a3; }
+html[data-theme="contrast"] .pill-built { background: #10292c; color: #b8ecf2; }
+html[data-theme="contrast"] .pill-new { background: #33171c; color: #ffc9d0; }
+html[data-theme="contrast"] .pill-active { background: #1d2433; color: #cdd8f5; }
+html[data-theme="contrast"] .pill-creator,
+html[data-theme="contrast"] .pill-seed,
+html[data-theme="contrast"] .pill-other,
+html[data-theme="contrast"] .pill-none { background: #1a222b; color: #dbe6ee; }
+
 html[data-theme="dark"] .prose,
 html[data-theme="contrast"] .prose { color: var(--ink); }
 html[data-theme="dark"] .prose blockquote,
@@ -7518,7 +7537,7 @@ html[data-theme="contrast"] .prose pre {
   background: #12100c;
   color: #f2e9d6;
 }
-html[data-theme="contrast"] .prose pre { background: #000; color: #fff; }
+html[data-theme="contrast"] .prose pre { background: #060a0e; color: #e6edf3; }
 
 html[data-theme="dark"] .code-block,
 html[data-theme="contrast"] .code-block { border-color: var(--line-2); }
@@ -7553,8 +7572,8 @@ html[data-theme="contrast"]::selection {
   color: #17150f;
 }
 html[data-theme="contrast"]::selection {
-  background: #ffd400;
-  color: #000;
+  background: #24c8db;
+  color: #041014;
 }
 
 /* --------------------------------------------------------------------------
@@ -7842,7 +7861,7 @@ html[data-theme="contrast"]::selection {
       <div class="theme-row">
         <button type="button" class="theme-btn" data-theme-btn="light" aria-pressed="true"><span class="theme-dot" style="--sw:#f3eddf"></span>Light</button>
         <button type="button" class="theme-btn" data-theme-btn="dark" aria-pressed="false"><span class="theme-dot" style="--sw:#17150f"></span>Dark</button>
-        <button type="button" class="theme-btn" data-theme-btn="contrast" aria-pressed="false"><span class="theme-dot" style="--sw:#000"></span>Contrast</button>
+        <button type="button" class="theme-btn" data-theme-btn="contrast" aria-pressed="false"><span class="theme-dot" style="--sw:#0b0f14"></span>Contrast</button>
       </div>
     </div>
 
@@ -8129,7 +8148,8 @@ function storageSet(key, value) {
   try { window.localStorage.setItem(key, value); return true; } catch (e) { return false; }
 }
 
-/* Color theme: light (the paper), dark (night), contrast (maximum). */
+/* Color theme: light (the paper), dark (night), contrast (high contrast,
+   low glare: near-white ink on navy rather than #fff on #000). */
 function applyTheme(name, persist = true) {
   const t = THEMES.includes(name) ? name : "light";
   document.documentElement.setAttribute("data-theme", t);
