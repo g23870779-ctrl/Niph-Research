@@ -1,8 +1,8 @@
 # Niph Research Science Fair — Interactive Exhibition
 
-> A read-only, offline exhibition of the Niph Research Science Fair. The interactive page and the machine-readable catalog are generated from the same approved export (data.json, filtered by PEP-FAIR-001).
+> A read-only, offline exhibition of the Niph Research Science Fair. The interactive page and the machine-readable catalog are generated from the same PEP-FAIR-001 approved export.
 
-- Generated: 2026-12-23T17:54:49+00:00
+- Generated: 2026-12-23T18:49:50+00:00
 - Schema: niph-fair/site-index/1.0
 - Manifest digest (sha256): 48680401ffdee81845015cad3463b9320b4bd8f6cfbfa229f7433570a13652b2
 - Counts: 25 booths, 347 files, 346 documents with embedded text, 84 prototypes, 69 findings, 2 publications
@@ -151,7 +151,7 @@ Use the stable ID (prototype:<stable_id>), not the prototype number: numbers can
 ## Notes for agents
 
 - Identifiers: booth:<number>, file:<path>, prototype:<stable_id>, publication:<slug>, finding:<path>.
-- Everything here comes from data.json, the publication-gated export; excluded files never appear in these artifacts.
-- Full document text is embedded in index.html (gzip + base64) and listed under data.json -> docs; site-index.json is the catalog, not a text dump.
+- Everything here comes from the publication-gated export; excluded files never appear in these artifacts.
+- Full document text is embedded in index.html (gzip + base64); site-index.json is the catalog, not a text dump.
 - Hash routes (#/booth/00, #/doc?path=...) are application states, not separate static HTML pages. Per-entity static pages and a canonical-URL sitemap are deferred until a deployment base URL is recorded.
 - A manifest digest is a snapshot, not a signature; run verify_build.py on the build.
