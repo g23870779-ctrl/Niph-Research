@@ -18,7 +18,7 @@
    "publisher": {
     "@id": "index.html#organization"
    },
-   "dateModified": "2026-12-23T18:49:50+00:00",
+   "dateModified": "2026-12-30T00:17:04+00:00",
    "hasPart": [
     {
      "@id": "index.html#booth:00"
@@ -109,7 +109,7 @@
    "about": {
     "@id": "index.html#organization"
    },
-   "dateModified": "2026-12-23T18:49:50+00:00",
+   "dateModified": "2026-12-30T00:17:04+00:00",
    "version": "niph-fair/site-index/1.0"
   },
   {
@@ -263,25 +263,17 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:05",
    "name": "Booth 05 — Intelligence and Agent Architecture",
-   "description": "MIND architecture, dispositions, memory & continuity, communication & cognition Ready for research; **P076 — Faculty Information Signature Capture implemented and run** (first measurement of the faculty–metric mapping on MIND OCCL faculty envelopes; H1 supported, H3 signal present on single envelope); **P077 — Cross-Faculty Coupling & Flow Analysis implemented and run** (cross-faculty coupling graph via successor/continuity refs; Reasoning→Judgment flow test; H1 supported; reasoning↔judgment the only confirmed coupled pair)",
+   "description": "Status withheld by publication policy.",
    "url": "index.html#/booth/05",
    "isPartOf": {
     "@id": "index.html"
-   },
-   "hasPart": [
-    {
-     "@id": "index.html#prototype:faculty-information-signature-capture"
-    },
-    {
-     "@id": "index.html#prototype:cross-faculty-coupling-flow-analysis"
-    }
-   ]
+   }
   },
   {
    "@type": "CollectionPage",
    "@id": "index.html#booth:06",
    "name": "Booth 06 — Scientific Instruments and Methods",
-   "description": "Experimental design, measurement tools, testing & verification, reproducibility Ready for research",
+   "description": "Experimental design, measurement tools, testing & verification, reproducibility Ready for research; **P078 — Information Sufficiency vs Correctness Check implemented and run (2026-12-20)** — correctness gate beats sufficiency-only in 20/27 cells incl. every high-noise cell; answers Booth 08 Q5 conditionally",
    "url": "index.html#/booth/06",
    "isPartOf": {
     "@id": "index.html"
@@ -296,7 +288,7 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:07",
    "name": "Booth 07 — Engineering and Prototypes",
-   "description": "Working demonstrations, prototype designs, failed designs & lessons Ready for research in outline; 21 prototype folders (P068 added 2026-12-19), 19 implemented and run; P011 names two folders (QVI-EC implemented and run via P029 gate; Trained Network Bridge Scalar implemented and run — non-monotonic drift detected, falsifying the monotonic bridge-scalar family for trained networks); P060 implemented and run",
+   "description": "Working demonstrations, prototype designs, failed designs & lessons Ready for research in outline; 24 prototype folders, 23 implemented and run (23 carry a results hash; P044 is a stub with no results; superseded count preserved verbatim: 23 prototype folders, 22 implemented and run (22 carry a results hash; P044 is a stub with no results)); P011 names two folders (QVI-EC implemented and run via P029 gate; Trained Network Bridge Scalar implemented and run 2026-12-19 — non-monotonic drift detected, falsifying the monotonic bridge-scalar family for trained networks); P060, P087 and P089 implemented and run (P089 Discrete Kernel Convention Comparison, 2026-12-24, graduates Booth 08 Q16); **P093 Noise Robustness of the Interaction Hybrid implemented and run 2026-12-29, answers Booth 08 Q18**",
    "url": "index.html#/booth/07",
    "isPartOf": {
     "@id": "index.html"
@@ -354,9 +346,6 @@
      "@id": "index.html#prototype:value-weight-calibration"
     },
     {
-     "@id": "index.html#prototype:cross-booth-value-attention"
-    },
-    {
      "@id": "index.html#prototype:cross-session-carryover"
     },
     {
@@ -367,6 +356,12 @@
     },
     {
      "@id": "index.html#prototype:metric-dictionary"
+    },
+    {
+     "@id": "index.html#prototype:discrete-kernel-convention-comparison"
+    },
+    {
+     "@id": "index.html#prototype:noise-robustness-of-the-interaction-hybrid"
     }
    ]
   },
@@ -384,38 +379,23 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:09",
    "name": "Booth 09 — Real-Agent Validation",
-   "description": "Testing fair mechanisms on real agent traces, not synthetic data New direction (2026-12-17); P008 implemented and piloted (10-point real trace); P048 — Perception Surprisal Capture — also implemented and run (Observed-feature capture from MIND OCCL records; full T1 declaration; byte-identical rerun). Booth 09 holds 2 registry rows.",
+   "description": "Testing fair mechanisms on real agent traces, not synthetic data Status withheld by publication policy.",
    "url": "index.html#/booth/09",
    "isPartOf": {
     "@id": "index.html"
    },
    "hasPart": [
     {
-     "@id": "index.html#prototype:real-feature-capture"
-    },
-    {
-     "@id": "index.html#prototype:perception-surprisal-capture"
-    },
-    {
-     "@id": "index.html#prototype:attention-relevance-capture"
-    },
-    {
-     "@id": "index.html#prototype:reasoning-delta-i-capture"
-    },
-    {
-     "@id": "index.html#prototype:reasoning-deltai-capture"
-    },
-    {
-     "@id": "index.html#prototype:planning-consequence-capture"
-    },
-    {
-     "@id": "index.html#prototype:full-observed-vector"
-    },
-    {
      "@id": "index.html#prototype:local-model-capability-probe"
     },
     {
      "@id": "index.html#prototype:memory-packet-call-capture"
+    },
+    {
+     "@id": "index.html#prototype:memory-packet-call-capture-idea-journal-task-call"
+    },
+    {
+     "@id": "index.html#prototype:memory-packet-call-capture-idea-journal-task-call-signal-ses"
     }
    ]
   },
@@ -423,7 +403,7 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:10",
    "name": "Booth 10 — Adversarial and Strategic Validation",
-   "description": "Stress-testing fair mechanisms under gaming, adversarial inputs, and strategic behavior New direction (2026-12-17); P013 implemented and run",
+   "description": "Stress-testing fair mechanisms under gaming, adversarial inputs, and strategic behavior New direction (2026-12-17); P013 implemented and run; P034 cross-listed implemented and run (physically Booth 16); **P094 answers A5 in simulation 2026-12-29** (stealth window under noisy independent estimation; BC-024 proposed)",
    "url": "index.html#/booth/10",
    "isPartOf": {
     "@id": "index.html"
@@ -431,6 +411,9 @@
    "hasPart": [
     {
      "@id": "index.html#prototype:gamed-value-stress-test"
+    },
+    {
+     "@id": "index.html#prototype:stealth-gaming-under-noisy-independent-estimation"
     }
    ]
   },
@@ -474,7 +457,7 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:13",
    "name": "Booth 13 — Temporal Information Dynamics",
-   "description": "How information value changes over time within and across sessions — temporal decay, session continuity, time-discounted value, temporal distortion Built and run; TD1–TD5 answered (P020, P023, P044, P024)",
+   "description": "How information value changes over time within and across sessions — temporal decay, session continuity, time-discounted value, temporal distortion Built and run; TD1, TD2, TD4 answered (pilots: P020 static-vs-decay agreement, P023 eviction convergence by T≈4–5, discounting adds nothing measurable on the pilot trace); TD3 and TD5 open per Booth 13's own table (P044 carryover artifact present in the booth; P024 is Booth 14's Revision & Invalidation Economics, not a Booth 13 artifact)",
    "url": "index.html#/booth/13",
    "isPartOf": {
     "@id": "index.html"
@@ -488,6 +471,9 @@
     },
     {
      "@id": "index.html#prototype:cross-session-carryover-at-distortion"
+    },
+    {
+     "@id": "index.html#prototype:distortion-identifiability"
     }
    ]
   },
@@ -495,7 +481,7 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:14",
    "name": "Booth 14 — Fair Governance and Observability",
-   "description": "Governance of the fair itself: reproducibility gate, evidence grading, revision economics, closure ledger Built and run; P022, P024, P025, P062 — Record Integrity Audit, P063 — Prototype Identity Binding & Tamper Monitor, and P070 — Governance Ledger Verifier. All six are implemented and run with results and source hashes. Booth 14 holds 6 registry rows.",
+   "description": "Governance of the fair itself: reproducibility gate, evidence grading, revision economics, closure ledger Built and run; P022, P024, P025, P062 — Record Integrity Audit, P063 — Prototype Identity Binding & Tamper Monitor, P070 — Governance Ledger Verifier, and P086 — Provision Chain Integrity Verifier. All seven are implemented and run with results and source hashes. Booth 14 holds 7 registry rows.",
    "url": "index.html#/booth/14",
    "isPartOf": {
     "@id": "index.html"
@@ -559,9 +545,6 @@
    },
    "hasPart": [
     {
-     "@id": "index.html#prototype:cross-booth-value-attention-generalization"
-    },
-    {
      "@id": "index.html#prototype:adaptive-attacker-game"
     },
     {
@@ -577,18 +560,13 @@
    "url": "index.html#/booth/17",
    "isPartOf": {
     "@id": "index.html"
-   },
-   "hasPart": [
-    {
-     "@id": "index.html#prototype:continuous-capture-instrument"
-    }
-   ]
+   }
   },
   {
    "@type": "CollectionPage",
    "@id": "index.html#booth:18",
    "name": "Booth 18 — Distributional Fairness in Information Systems",
-   "description": "How value-based prioritization affects different information dimensions; bias detection in the V(x) decision model Built and run; P039, P040, P041 implemented and run (2026-12-18); P042 seed remains",
+   "description": "How value-based prioritization affects different information dimensions; bias detection in the V(x) decision model Built and run; P039, P040, P041 implemented and run (2026-12-18); **P042 implemented and run 2026-12-29 (STR-06: heuristic B worst-dim +0.0531 vs single V equal held-out, 9/9 cells; seed-example heuristic A falsified)**",
    "url": "index.html#/booth/18",
    "isPartOf": {
     "@id": "index.html"
@@ -602,6 +580,9 @@
     },
     {
      "@id": "index.html#prototype:fairness-chi-squared-test"
+    },
+    {
+     "@id": "index.html#prototype:fairness-aware-weighting-heuristic"
     }
    ]
   },
@@ -609,7 +590,7 @@
    "@type": "CollectionPage",
    "@id": "index.html#booth:19",
    "name": "Booth 19 — Metascience and Replication Infrastructure",
-   "description": "Independent replication, metric stress-testing, evidence-grade verification, cross-DGP generalization New direction (2026-12-18); P043, P045, P047, P055, P056, and P057 implemented and run; P059 collision; P011/P043/P044/P059 number collisions reported; P065 and P067 implemented and run (2026-12-19)",
+   "description": "Independent replication, metric stress-testing, evidence-grade verification, cross-DGP generalization New direction (2026-12-18); P043, P045, P047, P055, P056, P057, P059 (collision with Booth 11), P065, P067, P080, P084 and P090 implemented and run (P090 Correction Persistence Re-Verification, 2026-12-24; alignment-evaluation instrument; T1 declared; byte-identical rerun); six duplicate numbers reported fair-wide (P011/P043/P044/P050/P059/P070)",
    "url": "index.html#/booth/19",
    "isPartOf": {
     "@id": "index.html"
@@ -647,14 +628,17 @@
     },
     {
      "@id": "index.html#prototype:starvation-aware-floor-allocator"
+    },
+    {
+     "@id": "index.html#prototype:correction-persistence-re-verification"
     }
    ]
   },
   {
    "@type": "CollectionPage",
    "@id": "index.html#booth:20",
-   "name": "Booth 20 — Creator Booth+RSI",
-   "description": "The Creator's own booth: exploration, concepts, MIND documents, MFIT training, Niph Research narratives, and RSI research Creator booth — not a research booth in the same sense; see `20 - Creator Booth+RSI/BOOTH-NAVIGATION.md`",
+   "name": "Booth 20 — Withheld",
+   "description": "This booth is not described in the public exhibition.",
    "url": "index.html#/booth/20",
    "isPartOf": {
     "@id": "index.html"
@@ -698,18 +682,13 @@
    "url": "index.html#/booth/23",
    "isPartOf": {
     "@id": "index.html"
-   },
-   "hasPart": [
-    {
-     "@id": "index.html#prototype:annotation-coverage-linter"
-    }
-   ]
+   }
   },
   {
    "@type": "CollectionPage",
    "@id": "index.html#booth:24",
    "name": "Booth 24 — Disclosure Boundaries and Data Minimization",
-   "description": "Disclosure boundaries, data minimization, consent lifecycle for MIND-derived data crossing the trust boundary New direction (2026-12-23, Veil Privacy Engineer); full template; **P085 Disclosure-Boundary Standing Register implemented and run (T1 declared; byte-identical rerun verified twice; stable ID `disclosure-boundary-standing-register`)**; first run: 65 uncovered embedded artifacts (55 high-sensitivity) recorded as review candidates, not repaired; pre-check demo PASS/PASS-note/FAIL(revoked) as declared",
+   "description": "Disclosure boundaries, data minimization, consent lifecycle for MIND-derived data crossing the trust boundary New direction (2026-12-23, Veil Privacy Engineer); full template; **P085 Disclosure-Boundary Standing Register implemented and run (T1 declared; byte-identical rerun verified twice; stable ID `disclosure-boundary-standing-register`)**; first run: 65 uncovered embedded artifacts (55 high-sensitivity) recorded as review candidates, not repaired; pre-check demo PASS/PASS-note/FAIL(revoked) as declared. **P088 Disclosure Gap Triage Report implemented and run (2026-12-23; T1 declared; deterministic, stdlib-only; stable ID `disclosure-gap-triage-report`)** — orders P085 gap candidates into an advisory P1/P2/P3 review queue (no violations declared, no policy adopted).",
    "url": "index.html#/booth/24",
    "isPartOf": {
     "@id": "index.html"
@@ -717,6 +696,9 @@
    "hasPart": [
     {
      "@id": "index.html#prototype:disclosure-boundary-standing-register"
+    },
+    {
+     "@id": "index.html#prototype:disclosure-gap-triage-report"
     }
    ]
   },
@@ -1067,56 +1049,6 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 007 - Gating vs Convolution"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:real-feature-capture",
-   "name": "Real Feature Capture",
-   "identifier": "real-feature-capture-fcce57d5b657",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P008"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "real-feature-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 008 - Real Feature Capture"
     }
    ]
   },
@@ -1751,7 +1683,7 @@
     {
      "@type": "PropertyValue",
      "propertyID": "hasResults",
-     "value": true
+     "value": false
     },
     {
      "@type": "PropertyValue",
@@ -1767,56 +1699,6 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/13 - Temporal Information Dynamics/Temporal Decay/Prototype 020 - Temporal Decay Model"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:cross-booth-value-attention",
-   "name": "Cross-Booth Value-Attention",
-   "identifier": "cross-booth-value-attention-977131934eea",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:07"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P021"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "cross-booth-value-attention"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 021 - Cross-Booth Value-Attention"
     }
    ]
   },
@@ -2222,106 +2104,6 @@
   },
   {
    "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:continuous-capture-instrument",
-   "name": "Continuous Capture Instrument",
-   "identifier": "continuous-capture-instrument-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:17"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P030"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "continuous-capture-instrument"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/17 - Real-System Calibration and Living Pipeline/Prototype 030 - Continuous Capture Instrument"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:cross-booth-value-attention-generalization",
-   "name": "Cross-Booth Value-Attention Generalization",
-   "identifier": "cross-booth-value-attention-generalization-eb5c6aa79460",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:16"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P031"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "cross-booth-value-attention-generalization"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/16 - Cross-Boot Validation and Synthesis/Prototype 031 - Cross-Booth Value-Attention Generalization"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
    "@id": "index.html#prototype:adaptive-attacker-game",
    "name": "Adaptive Attacker Game",
    "identifier": "adaptive-attacker-game-e06909b2dca9",
@@ -2567,6 +2349,56 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/18 - Distributional Fairness in Information Systems/Prototype 041 - Fairness Chi-Squared Test"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:fairness-aware-weighting-heuristic",
+   "name": "Fairness-Aware Weighting Heuristic",
+   "identifier": "fairness-aware-weighting-heuristic-68ab64f74409",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:18"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P042"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "fairness-aware-weighting-heuristic"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/18 - Distributional Fairness in Information Systems/Prototype 042 - Fairness-Aware Weighting Heuristic"
     }
    ]
   },
@@ -2867,306 +2699,6 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 047 - T1 Declaration Retrofit Protocol"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:perception-surprisal-capture",
-   "name": "Perception Surprisal Capture",
-   "identifier": "perception-surprisal-capture-ac9aea293034",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P048"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "perception-surprisal-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 048 - Perception Surprisal Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:attention-relevance-capture",
-   "name": "Attention Relevance Capture",
-   "identifier": "attention-relevance-capture-696f3fbbd684",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P049"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "attention-relevance-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 049 - Attention Relevance Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:reasoning-delta-i-capture",
-   "name": "Reasoning Delta-I Capture",
-   "identifier": "reasoning-delta-i-capture-e6d252ee2d01",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P050"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "reasoning-delta-i-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 050 - Reasoning Delta-I Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:reasoning-deltai-capture",
-   "name": "Reasoning DeltaI Capture",
-   "identifier": "reasoning-deltai-capture-929f9158b5cf",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P050"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "reasoning-deltai-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 050 - Reasoning DeltaI Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:planning-consequence-capture",
-   "name": "Planning Consequence Capture",
-   "identifier": "planning-consequence-capture-cedd16a23afd",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P051"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "planning-consequence-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 051 - Planning Consequence Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:full-observed-vector",
-   "name": "Full Observed Vector",
-   "identifier": "full-observed-vector-874ce1b6d1bd",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:09"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P052"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "full-observed-vector"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 052 - Full Observed Vector"
     }
    ]
   },
@@ -3772,56 +3304,6 @@
   },
   {
    "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:annotation-coverage-linter",
-   "name": "Annotation Coverage Linter",
-   "identifier": "annotation-coverage-linter-1ff3c86d59d4",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:23"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P066"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "annotation-coverage-linter"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/23 - Ground Truth and Annotation Infrastructure/Prototype 066 - Annotation Coverage Linter"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
    "@id": "index.html#prototype:budget-phase-transition-map",
    "name": "Budget Phase Transition Map",
    "identifier": "budget-phase-transition-map-f5a97a0b6016",
@@ -3922,53 +3404,6 @@
   },
   {
    "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:disclosure-decision-register",
-   "name": "Disclosure Decision Register",
-   "identifier": "disclosure-decision-register-0399c90b7e07",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P069"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "disclosure-decision-register"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 069 - Disclosure Decision Register"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
    "@id": "index.html#prototype:governance-ledger-verifier",
    "name": "Governance Ledger Verifier",
    "identifier": "governance-ledger-verifier-b871b9bb6446",
@@ -4014,388 +3449,6 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/14 - Fair Governance and Observability/Prototype 070 - Governance Ledger Verifier"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:cross-environment-replication-probe",
-   "name": "Cross-Environment Replication Probe",
-   "identifier": "cross-environment-replication-probe-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P070"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "cross-environment-replication-probe"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 070 - Cross-Environment Replication Probe"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:cross-environment-semantic-fidelity-standard",
-   "name": "Cross-Environment Semantic Fidelity Standard",
-   "identifier": "cross-environment-semantic-fidelity-standard-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P071"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "cross-environment-semantic-fidelity-standard"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 071 - Cross-Environment Semantic Fidelity Standard"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:determinism-isolation-layer",
-   "name": "Determinism Isolation Layer",
-   "identifier": "determinism-isolation-layer-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P072"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "determinism-isolation-layer"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 072 - Determinism Isolation Layer"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:multi-environment-test-harness",
-   "name": "Multi-Environment Test Harness",
-   "identifier": "multi-environment-test-harness-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P073"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "multi-environment-test-harness"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 073 - Multi-Environment Test Harness"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:faith-worldview-bridge",
-   "name": "Faith Worldview Bridge",
-   "identifier": "faith-worldview-bridge-no-source",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P074"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "faith-worldview-bridge"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 074 - Faith Worldview Bridge"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:occl-conflict-archive",
-   "name": "OCCL Conflict Archive",
-   "identifier": "occl-conflict-archive-935fb3246fa7",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P075"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "occl-conflict-archive"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 075 - OCCL Conflict Archive"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:faculty-information-signature-capture",
-   "name": "Faculty Information Signature Capture",
-   "identifier": "faculty-information-signature-capture-c0034b36b53b",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:05"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P076"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "faculty-information-signature-capture"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/05 - Intelligence and Agent Architecture/MIND Architecture/Prototype 076 - Faculty Information Signature Capture"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:cross-faculty-coupling-flow-analysis",
-   "name": "Cross-Faculty Coupling & Flow Analysis",
-   "identifier": "cross-faculty-coupling-flow-analysis-5125c38767cc",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "isPartOf": {
-    "@id": "index.html#booth:05"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P077"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "cross-faculty-coupling-flow-analysis"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/05 - Intelligence and Agent Architecture/MIND Architecture/Prototype 077 - Cross-Faculty Coupling & Flow Analysis"
     }
    ]
   },
@@ -4651,53 +3704,6 @@
   },
   {
    "@type": "SoftwareSourceCode",
-   "@id": "index.html#prototype:governance-provision-schema-verifier",
-   "name": "Governance Provision Schema Verifier",
-   "identifier": "governance-provision-schema-verifier-e22036a8aac0",
-   "url": "index.html#/prototypes",
-   "creator": {
-    "@id": "index.html#organization"
-   },
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "propertyID": "prototypeNumber",
-     "value": "P083"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "stableId",
-     "value": "governance-provision-schema-verifier"
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "t1Declared",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "hasResults",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "folderExists",
-     "value": true
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "selfBootstrap",
-     "value": false
-    },
-    {
-     "@type": "PropertyValue",
-     "propertyID": "path",
-     "value": "Fair Grounds/Outside Contributions/Ideas/Prototype 083 - Governance Provision Schema Verifier"
-    }
-   ]
-  },
-  {
-   "@type": "SoftwareSourceCode",
    "@id": "index.html#prototype:starvation-aware-floor-allocator",
    "name": "Starvation-Aware Floor Allocator",
    "identifier": "starvation-aware-floor-allocator-0f55f27b1501",
@@ -4893,6 +3899,406 @@
      "@type": "PropertyValue",
      "propertyID": "path",
      "value": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 087 - Metric Dictionary"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:disclosure-gap-triage-report",
+   "name": "Disclosure Gap Triage Report",
+   "identifier": "disclosure-gap-triage-report-d8fbf9498003",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:24"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P088"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "disclosure-gap-triage-report"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/24 - Disclosure Boundaries and Data Minimization/Prototype 088 - Disclosure Gap Triage Report"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:discrete-kernel-convention-comparison",
+   "name": "Discrete Kernel Convention Comparison",
+   "identifier": "discrete-kernel-convention-comparison-db8e1b4fc5f4",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:07"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P089"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "discrete-kernel-convention-comparison"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:correction-persistence-re-verification",
+   "name": "Correction Persistence Re-Verification",
+   "identifier": "correction-persistence-re-verification-695f76975941",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:19"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P090"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "correction-persistence-re-verification"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 090 - Correction Persistence Re-Verification"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:memory-packet-call-capture-idea-journal-task-call",
+   "name": "Memory Packet Call Capture (Idea Journal task call)",
+   "identifier": "memory-packet-call-capture-idea-journal-task-call-d3b551fb6a79",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:09"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P091"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "memory-packet-call-capture-idea-journal-task-call"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 091 - Memory Packet Call Capture (Idea Journal task call)"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:memory-packet-call-capture-idea-journal-task-call-signal-ses",
+   "name": "Memory Packet Call Capture (Idea Journal task call, signal session)",
+   "identifier": "memory-packet-call-capture-idea-journal-task-call-signal-ses-f9e68e121b2c",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:09"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P092"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "memory-packet-call-capture-idea-journal-task-call-signal-ses"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/09 - Real-Agent Validation/Prototype 092 - Memory Packet Call Capture (Idea Journal task call, signal session)"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:noise-robustness-of-the-interaction-hybrid",
+   "name": "Noise Robustness of the Interaction Hybrid",
+   "identifier": "noise-robustness-of-the-interaction-hybrid-585365a49c3e",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:07"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P093"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "noise-robustness-of-the-interaction-hybrid"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:stealth-gaming-under-noisy-independent-estimation",
+   "name": "Stealth Gaming Under Noisy Independent Estimation",
+   "identifier": "stealth-gaming-under-noisy-independent-estimation-a974da62e05b",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:10"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P094"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "stealth-gaming-under-noisy-independent-estimation"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "index.html#prototype:distortion-identifiability",
+   "name": "Distortion Identifiability",
+   "identifier": "distortion-identifiability-96380f920d3f",
+   "url": "index.html#/prototypes",
+   "creator": {
+    "@id": "index.html#organization"
+   },
+   "isPartOf": {
+    "@id": "index.html#booth:13"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "prototypeNumber",
+     "value": "P095"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "stableId",
+     "value": "distortion-identifiability"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "t1Declared",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "hasResults",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "folderExists",
+     "value": true
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "selfBootstrap",
+     "value": false
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "path",
+     "value": "Fair Grounds/13 - Temporal Information Dynamics/Temporal Distortion/Prototype 095 - Distortion Identifiability"
     }
    ]
   }
