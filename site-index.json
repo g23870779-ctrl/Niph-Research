@@ -1,26 +1,26 @@
 {
  "schemaVersion": "niph-fair/site-index/1.0",
- "generated": "2027-01-01T11:06:20+00:00",
+ "generated": "2027-01-02T07:56:48+00:00",
  "policy": {
   "id": "PEP-FAIR-001",
   "version": "1.0",
   "fileSha256": "864262012cc435a115062189df52bedd965087d273e1b879787d15f9b929deeb",
-  "includedFiles": 293,
+  "includedFiles": 286,
   "redactedDocuments": 15
  },
  "source": {
   "export": "data.json",
   "visibility": "internal build export; not a deployed artifact",
-  "manifestDigest": "c970843f8c4a7d45a9c84ab29ed4015f62cbac335f0378a9c3b32e15bc19d474",
-  "manifestFileCount": 293,
+  "manifestDigest": "655bcdd0f73eb5c36d60629a34d95264ce32ca5c1d25e19e42e6150116924619",
+  "manifestFileCount": 286,
   "note": "The public machine-readable catalog is site-index.json. It is generated from data.json, the PEP-FAIR-001 approved export, which is an internal build input and is not deployed. This script never opens the fair folder; file-level exclusions are applied upstream. Projected metadata is reported by verify_build.py --metadata-audit."
  },
  "counts": {
   "booths": 25,
-  "files": 293,
-  "documents": 289,
-  "prototypes": 64,
-  "findings": 62,
+  "files": 286,
+  "documents": 285,
+  "prototypes": 62,
+  "findings": 60,
   "publications": 0
  },
  "idSchemes": {
@@ -281,10 +281,10 @@
    "updated": "2026-12-31T15:19:15Z",
    "hasReadme": false,
    "counts": {
-    "files": 63,
-    "findings": 21,
-    "prototypeFolders": 22,
-    "registryRows": 22
+    "files": 59,
+    "findings": 20,
+    "prototypeFolders": 21,
+    "registryRows": 21
    },
    "files": [
     "file:Fair Grounds/07 - Engineering and Prototypes/Failed Designs and Lessons/README.md",
@@ -345,11 +345,7 @@
     "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/Limitations and Unresolved Questions.md",
     "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/README.md",
     "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/prototype.py",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/results.txt",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/Limitations and Unresolved Questions.md",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/README.md",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/prototype.py",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt"
+    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/results.txt"
    ],
    "prototypes": [
     "prototype:convolution-and-sampling",
@@ -372,12 +368,10 @@
     "prototype:fair-prototype-health-monitor",
     "prototype:interactive-value-model-dashboard",
     "prototype:metric-dictionary",
-    "prototype:discrete-kernel-convention-comparison",
-    "prototype:noise-robustness-of-the-interaction-hybrid"
+    "prototype:discrete-kernel-convention-comparison"
    ],
    "findings": [
     "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 068 - Interactive Value Model Dashboard/results.txt",
-    "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
     "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 089 - Discrete Kernel Convention Comparison/results.txt",
     "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 087 - Metric Dictionary/results.txt",
     "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 060 - Fair Prototype Health Monitor/results.txt",
@@ -455,27 +449,23 @@
    "status": "New direction (2026-12-17); P013 implemented and run; P034 cross-listed implemented and run (physically Booth 16); **P094 answers A5 in simulation 2026-12-29** (stealth window under noisy independent estimation; BC-024 proposed)",
    "statusLabel": "New direction",
    "url": "index.html#/booth/10",
-   "updated": "2026-12-29T15:12:49Z",
+   "updated": "2026-12-17T16:38:06Z",
    "hasReadme": false,
    "counts": {
-    "files": 5,
-    "findings": 3,
-    "prototypeFolders": 2,
-    "registryRows": 2
+    "files": 3,
+    "findings": 2,
+    "prototypeFolders": 1,
+    "registryRows": 1
    },
    "files": [
     "file:Fair Grounds/10 - Adversarial and Strategic Validation/Hypothesis.md",
     "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 013 - Gamed Value Stress Test/results.txt",
-    "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/Limitations and Unresolved Questions.md",
-    "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
     "file:Fair Grounds/10 - Adversarial and Strategic Validation/Results and Evidence.md"
    ],
    "prototypes": [
-    "prototype:gamed-value-stress-test",
-    "prototype:stealth-gaming-under-noisy-independent-estimation"
+    "prototype:gamed-value-stress-test"
    ],
    "findings": [
-    "finding:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
     "finding:Fair Grounds/10 - Adversarial and Strategic Validation/Results and Evidence.md",
     "finding:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 013 - Gamed Value Stress Test/results.txt"
    ]
@@ -2543,66 +2533,6 @@
    "publishedSha256": "0f55b95f101888c11e19f9b2ec87daf284d033571941a8fb447739fb07e33346"
   },
   {
-   "id": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/Limitations and Unresolved Questions.md",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/Limitations and Unresolved Questions.md",
-   "name": "Limitations and Unresolved Questions.md",
-   "extension": "md",
-   "kind": "document",
-   "bytes": 3169,
-   "modified": "2026-12-29T11:36:13Z",
-   "sha256": "914df9e2909a44ae7a97db7b4710623737cd45affc2a475451a39953065cc014",
-   "boothId": "booth:07",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid%2FLimitations%20and%20Unresolved%20Questions.md",
-   "rawUrl": "../Fair%20Grounds/07%20-%20Engineering%20and%20Prototypes/Working%20Demonstrations/Prototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid/Limitations%20and%20Unresolved%20Questions.md",
-   "publishedSha256": "914df9e2909a44ae7a97db7b4710623737cd45affc2a475451a39953065cc014"
-  },
-  {
-   "id": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/README.md",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/README.md",
-   "name": "README.md",
-   "extension": "md",
-   "kind": "document",
-   "bytes": 5699,
-   "modified": "2026-12-29T11:33:03Z",
-   "sha256": "90496382a9a9e9ad102cb45b48de98be7cd7c6bb3e9a71aa8a17719b17d8f8f4",
-   "boothId": "booth:07",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid%2FREADME.md",
-   "rawUrl": "../Fair%20Grounds/07%20-%20Engineering%20and%20Prototypes/Working%20Demonstrations/Prototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid/README.md",
-   "publishedSha256": "90496382a9a9e9ad102cb45b48de98be7cd7c6bb3e9a71aa8a17719b17d8f8f4"
-  },
-  {
-   "id": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/prototype.py",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/prototype.py",
-   "name": "prototype.py",
-   "extension": "py",
-   "kind": "code",
-   "bytes": 10694,
-   "modified": "2026-12-29T11:28:05Z",
-   "sha256": "585365a49c3e932ba8bb49cafca1fb03eab93f26a67f6d05f516cb8ee4670adf",
-   "boothId": "booth:07",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid%2Fprototype.py",
-   "rawUrl": "../Fair%20Grounds/07%20-%20Engineering%20and%20Prototypes/Working%20Demonstrations/Prototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid/prototype.py",
-   "publishedSha256": "585365a49c3e932ba8bb49cafca1fb03eab93f26a67f6d05f516cb8ee4670adf"
-  },
-  {
-   "id": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
-   "name": "results.txt",
-   "extension": "txt",
-   "kind": "text",
-   "bytes": 6128,
-   "modified": "2026-12-29T11:28:46Z",
-   "sha256": "9925ed0ffcf826bdfa72ae2e35cd02c15ac68bebf359932ca8816f99bd5d4a82",
-   "boothId": "booth:07",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid%2Fresults.txt",
-   "rawUrl": "../Fair%20Grounds/07%20-%20Engineering%20and%20Prototypes/Working%20Demonstrations/Prototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid/results.txt",
-   "publishedSha256": "884fd4c9f3df0be4dc40141a1be7b547a099d22f754192c3efb1e4b14f670876"
-  },
-  {
    "id": "file:Fair Grounds/08 - Open Research/Competing Hypotheses/README.md",
    "path": "Fair Grounds/08 - Open Research/Competing Hypotheses/README.md",
    "name": "README.md",
@@ -2691,36 +2621,6 @@
    "url": "index.html#/doc?path=Fair%20Grounds%2F10%20-%20Adversarial%20and%20Strategic%20Validation%2FPrototype%20013%20-%20Gamed%20Value%20Stress%20Test%2Fresults.txt",
    "rawUrl": "../Fair%20Grounds/10%20-%20Adversarial%20and%20Strategic%20Validation/Prototype%20013%20-%20Gamed%20Value%20Stress%20Test/results.txt",
    "publishedSha256": "9e07414212f185334b649a462126cd4fb1a7fa36fdf5f2a9389e39ba7dc4fcc5"
-  },
-  {
-   "id": "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/Limitations and Unresolved Questions.md",
-   "path": "Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/Limitations and Unresolved Questions.md",
-   "name": "Limitations and Unresolved Questions.md",
-   "extension": "md",
-   "kind": "document",
-   "bytes": 4329,
-   "modified": "2026-12-29T15:12:49Z",
-   "sha256": "7e8e79c6ba4cc91f7d9e1e7b5d65b2faea89f50b6bfde69c570a8c6eda17dd49",
-   "boothId": "booth:10",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F10%20-%20Adversarial%20and%20Strategic%20Validation%2FPrototype%20094%20-%20Stealth%20Gaming%20Under%20Noisy%20Independent%20Estimation%2FLimitations%20and%20Unresolved%20Questions.md",
-   "rawUrl": "../Fair%20Grounds/10%20-%20Adversarial%20and%20Strategic%20Validation/Prototype%20094%20-%20Stealth%20Gaming%20Under%20Noisy%20Independent%20Estimation/Limitations%20and%20Unresolved%20Questions.md",
-   "publishedSha256": "7e8e79c6ba4cc91f7d9e1e7b5d65b2faea89f50b6bfde69c570a8c6eda17dd49"
-  },
-  {
-   "id": "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
-   "path": "Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
-   "name": "results.txt",
-   "extension": "txt",
-   "kind": "text",
-   "bytes": 4872,
-   "modified": "2026-12-29T15:10:31Z",
-   "sha256": "716a0a2e6eb68f57405fcd2ca968b8ba4ccd084e234edc0682f5b50367e1a94b",
-   "boothId": "booth:10",
-   "hasText": true,
-   "url": "index.html#/doc?path=Fair%20Grounds%2F10%20-%20Adversarial%20and%20Strategic%20Validation%2FPrototype%20094%20-%20Stealth%20Gaming%20Under%20Noisy%20Independent%20Estimation%2Fresults.txt",
-   "rawUrl": "../Fair%20Grounds/10%20-%20Adversarial%20and%20Strategic%20Validation/Prototype%20094%20-%20Stealth%20Gaming%20Under%20Noisy%20Independent%20Estimation/results.txt",
-   "publishedSha256": "56179a1001155805192b77e6eb52d5835a4c05c6e708bb7469d69246c6c294d7"
   },
   {
    "id": "file:Fair Grounds/10 - Adversarial and Strategic Validation/Results and Evidence.md",
@@ -5408,46 +5308,34 @@
    "publishedSha256": "5cc7c80c2c86348c4a01ecbef6619c3a4ee96cbf601ea8d597552c25ff994744"
   },
   {
-   "id": "file:Niph Research - Publication Standards/Live Publications/Niph-Research-Medieval-RPG-Publication-2026-12-29.pdf",
-   "path": "Niph Research - Publication Standards/Live Publications/Niph-Research-Medieval-RPG-Publication-2026-12-29.pdf",
-   "name": "Niph-Research-Medieval-RPG-Publication-2026-12-29.pdf",
-   "extension": "pdf",
-   "kind": "file",
-   "bytes": 55401,
-   "modified": "2026-12-31T00:57:39Z",
-   "sha256": "2cee445f6f34adfa0b41abe91f291901e4e260a72b0a400fbee75b48322f0280",
+   "id": "file:Niph Research - Publication Standards/Live Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28-data-provenance.md",
+   "path": "Niph Research - Publication Standards/Live Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28-data-provenance.md",
+   "name": "Niph-Research-Green-Snapshot-Publication-2026-12-28-data-provenance.md",
+   "extension": "md",
+   "kind": "document",
+   "bytes": 3623,
+   "modified": "2026-12-28T22:43:01Z",
+   "sha256": "d8fb440172d6a72ef39dc4eed7d41650c2f6887f42fef74b1b21032eb1609d55",
    "boothId": null,
-   "hasText": false,
-   "url": "index.html#/doc?path=Niph%20Research%20-%20Publication%20Standards%2FLive%20Publications%2FNiph-Research-Medieval-RPG-Publication-2026-12-29.pdf",
-   "rawUrl": "../Niph%20Research%20-%20Publication%20Standards/Live%20Publications/Niph-Research-Medieval-RPG-Publication-2026-12-29.pdf"
+   "hasText": true,
+   "url": "index.html#/doc?path=Niph%20Research%20-%20Publication%20Standards%2FLive%20Publications%2FRpg-Test-Snapshot%2FNiph-Research-Green-Snapshot-Publication-2026-12-28-data-provenance.md",
+   "rawUrl": "../Niph%20Research%20-%20Publication%20Standards/Live%20Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28-data-provenance.md",
+   "publishedSha256": "d8fb440172d6a72ef39dc4eed7d41650c2f6887f42fef74b1b21032eb1609d55"
   },
   {
-   "id": "file:Niph Research - Publication Standards/Live Publications/Niph-Research-Metascientific-Publication-2026-12-20.pdf",
-   "path": "Niph Research - Publication Standards/Live Publications/Niph-Research-Metascientific-Publication-2026-12-20.pdf",
-   "name": "Niph-Research-Metascientific-Publication-2026-12-20.pdf",
-   "extension": "pdf",
-   "kind": "file",
-   "bytes": 45275,
-   "modified": "2026-12-20T06:54:03Z",
-   "sha256": "63fd7642d57e9389ff74ad0966ecba1f27317752c2b8d8a534d4c284b1d4dddd",
+   "id": "file:Niph Research - Publication Standards/Live Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28.md",
+   "path": "Niph Research - Publication Standards/Live Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28.md",
+   "name": "Niph-Research-Green-Snapshot-Publication-2026-12-28.md",
+   "extension": "md",
+   "kind": "document",
+   "bytes": 16445,
+   "modified": "2026-12-28T22:43:01Z",
+   "sha256": "baecda9ee89e42fd849f487bcfd50c22eb1ed2be50ac080474f3971998483ca6",
    "boothId": null,
-   "hasText": false,
-   "url": "index.html#/doc?path=Niph%20Research%20-%20Publication%20Standards%2FLive%20Publications%2FNiph-Research-Metascientific-Publication-2026-12-20.pdf",
-   "rawUrl": "../Niph%20Research%20-%20Publication%20Standards/Live%20Publications/Niph-Research-Metascientific-Publication-2026-12-20.pdf"
-  },
-  {
-   "id": "file:Niph Research - Publication Standards/Live Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf",
-   "path": "Niph Research - Publication Standards/Live Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf",
-   "name": "Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf",
-   "extension": "pdf",
-   "kind": "file",
-   "bytes": 28300,
-   "modified": "2026-12-23T17:22:40Z",
-   "sha256": "8ba36c53b19f500fba2185115441960700d9648df3d7a1711fca5b3d4a704804",
-   "boothId": null,
-   "hasText": false,
-   "url": "index.html#/doc?path=Niph%20Research%20-%20Publication%20Standards%2FLive%20Publications%2FNiph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf",
-   "rawUrl": "../Niph%20Research%20-%20Publication%20Standards/Live%20Publications/Niph-Research-Starvation-Aware-Allocation-Publication-2026-12-23.pdf"
+   "hasText": true,
+   "url": "index.html#/doc?path=Niph%20Research%20-%20Publication%20Standards%2FLive%20Publications%2FRpg-Test-Snapshot%2FNiph-Research-Green-Snapshot-Publication-2026-12-28.md",
+   "rawUrl": "../Niph%20Research%20-%20Publication%20Standards/Live%20Publications/Rpg-Test-Snapshot/Niph-Research-Green-Snapshot-Publication-2026-12-28.md",
+   "publishedSha256": "baecda9ee89e42fd849f487bcfd50c22eb1ed2be50ac080474f3971998483ca6"
   }
  ],
  "prototypes": [
@@ -6939,56 +6827,6 @@
    ]
   },
   {
-   "id": "prototype:noise-robustness-of-the-interaction-hybrid",
-   "number": "P093",
-   "name": "Noise Robustness of the Interaction Hybrid",
-   "uid": "noise-robustness-of-the-interaction-hybrid-585365a49c3e",
-   "stableId": "noise-robustness-of-the-interaction-hybrid",
-   "boothId": "booth:07",
-   "boothLabel": "07 - Engineering and Prototypes",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid",
-   "url": "index.html#/prototypes",
-   "folderExists": true,
-   "t1Declared": true,
-   "hasReadme": true,
-   "hasResults": true,
-   "hasLimitations": true,
-   "selfBootstrap": false,
-   "files": [
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/Limitations and Unresolved Questions.md",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/README.md",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/prototype.py",
-    "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt"
-   ],
-   "findings": [
-    "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt"
-   ]
-  },
-  {
-   "id": "prototype:stealth-gaming-under-noisy-independent-estimation",
-   "number": "P094",
-   "name": "Stealth Gaming Under Noisy Independent Estimation",
-   "uid": "stealth-gaming-under-noisy-independent-estimation-a974da62e05b",
-   "stableId": "stealth-gaming-under-noisy-independent-estimation",
-   "boothId": "booth:10",
-   "boothLabel": "10 - Adversarial and Strategic Validation",
-   "path": "Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation",
-   "url": "index.html#/prototypes",
-   "folderExists": true,
-   "t1Declared": true,
-   "hasReadme": false,
-   "hasResults": true,
-   "hasLimitations": true,
-   "selfBootstrap": false,
-   "files": [
-    "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/Limitations and Unresolved Questions.md",
-    "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt"
-   ],
-   "findings": [
-    "finding:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt"
-   ]
-  },
-  {
    "id": "prototype:distortion-identifiability",
    "number": "P095",
    "name": "Distortion Identifiability",
@@ -7124,32 +6962,6 @@
    "excerpt": "Prototype 042 - Fairness-Aware Weighting Heuristic Booth 18 - Distributional Fairness in Information Systems N=240 items/trial conditions=('C-driven', 'S-driven', 'mixed') trials/cell=200 alpha=0.05 held-out rhos=(-0.45, 0.45, 0.8) (never swept by P039/P040/P041) budgets 72/48/96",
    "url": "index.html#/findings",
    "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F18%20-%20Distributional%20Fairness%20in%20Information%20Systems%2FPrototype%20042%20-%20Fairness-Aware%20Weighting%20Heuristic%2Fresults.txt"
-  },
-  {
-   "id": "finding:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
-   "name": "results.txt",
-   "path": "Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
-   "boothId": "booth:10",
-   "prototypeId": "prototype:stealth-gaming-under-noisy-independent-estimation",
-   "documentId": "file:Fair Grounds/10 - Adversarial and Strategic Validation/Prototype 094 - Stealth Gaming Under Noisy Independent Estimation/results.txt",
-   "bytes": 4872,
-   "modified": "2026-12-29T15:10:31Z",
-   "excerpt": "Prototype 094 - Stealth Gaming Under Noisy Independent Estimation (Booth 10 A5) N=200 budget=40 trials/cell=100 (anchor cell 200) Base outcome: P001 C-driven (controls Part A); attack inflates claimed features Q_est = 1 - mean|claim - estimate| over S,R,U,C; estimator = P009 nominal channels x multiplier Strategies…",
-   "url": "index.html#/findings",
-   "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F10%20-%20Adversarial%20and%20Strategic%20Validation%2FPrototype%20094%20-%20Stealth%20Gaming%20Under%20Noisy%20Independent%20Estimation%2Fresults.txt"
-  },
-  {
-   "id": "finding:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
-   "name": "results.txt",
-   "path": "Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
-   "boothId": "booth:07",
-   "prototypeId": "prototype:noise-robustness-of-the-interaction-hybrid",
-   "documentId": "file:Fair Grounds/07 - Engineering and Prototypes/Working Demonstrations/Prototype 093 - Noise Robustness of the Interaction Hybrid/results.txt",
-   "bytes": 6128,
-   "modified": "2026-12-29T11:28:46Z",
-   "excerpt": "Prototype 093 - Noise Robustness of the Interaction Hybrid (Q18) fs = 100.0 Hz duration = 10.0 s N = 1000 samples Signal x = sin(4 Hz) + sin(12 Hz) + sin(24 Hz); target = 12 Hz mid band Strategies: ['A', 'B', 'A+B', 'A.B', 'A*B'] Parents: A (exp lowpass tau=8.0) , B (first difference) Noise: additive white on input…",
-   "url": "index.html#/findings",
-   "viewerUrl": "index.html#/doc?path=Fair%20Grounds%2F07%20-%20Engineering%20and%20Prototypes%2FWorking%20Demonstrations%2FPrototype%20093%20-%20Noise%20Robustness%20of%20the%20Interaction%20Hybrid%2Fresults.txt"
   },
   {
    "id": "finding:Fair Grounds/19 - Metascience and Replication Infrastructure/Prototype 090 - Correction Persistence Re-Verification/results.txt",
