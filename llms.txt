@@ -2,10 +2,10 @@
 
 > A read-only, offline exhibition of the Niph Research Science Fair. The interactive page and the machine-readable catalog are generated from the same PEP-FAIR-001 approved export.
 
-- Generated: 2027-01-01T11:06:20+00:00
+- Generated: 2027-01-02T07:56:48+00:00
 - Schema: niph-fair/site-index/1.0
-- Manifest digest (sha256): c970843f8c4a7d45a9c84ab29ed4015f62cbac335f0378a9c3b32e15bc19d474
-- Counts: 25 booths, 293 files, 289 documents with embedded text, 64 prototypes, 62 findings, 0 publications
+- Manifest digest (sha256): 655bcdd0f73eb5c36d60629a34d95264ce32ca5c1d25e19e42e6150116924619
+- Counts: 25 booths, 286 files, 285 documents with embedded text, 62 prototypes, 60 findings, 0 publications
 
 ## Entry points
 
@@ -122,8 +122,6 @@ Use the stable ID (prototype:<stable_id>), not the prototype number: numbers can
 - P088 — Disclosure Gap Triage Report (prototype:disclosure-gap-triage-report; booth:24): T1 declared; results none published; folder on disk; findings 0.
 - P089 — Discrete Kernel Convention Comparison (prototype:discrete-kernel-convention-comparison; booth:07): T1 declared; results published; folder on disk; findings 1.
 - P090 — Correction Persistence Re-Verification (prototype:correction-persistence-re-verification; booth:19): T1 declared; results published; folder on disk; findings 1.
-- P093 — Noise Robustness of the Interaction Hybrid (prototype:noise-robustness-of-the-interaction-hybrid; booth:07): T1 declared; results published; folder on disk; findings 1.
-- P094 — Stealth Gaming Under Noisy Independent Estimation (prototype:stealth-gaming-under-noisy-independent-estimation; booth:10): T1 declared; results published; folder on disk; findings 1.
 - P095 — Distortion Identifiability (prototype:distortion-identifiability; booth:13): T1 declared; results published; folder on disk; findings 1.
 - P097 — Amendment and Revocation Behavior Probe (prototype:amendment-and-revocation-behavior-probe; booth:14): T1 declared; results published; folder on disk; findings 1.
 - P098 — T1 Audit Integration and Hard-vs-Soft Companion Gate (prototype:t1-audit-integration-and-hard-vs-soft-companion-gate; booth:19): T1 declared; results none published; folder on disk; findings 0.
